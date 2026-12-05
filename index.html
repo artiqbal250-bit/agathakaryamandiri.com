@@ -1690,6 +1690,89 @@
         bottom: 112px;
       }
     }
+  
+    
+    /* Header & footer refinement — desktop and mobile */
+    html { scroll-padding-top: 92px; }
+    header.site-header {
+      background: rgba(9, 7, 6, 0.82);
+      -webkit-backdrop-filter: blur(12px);
+      backdrop-filter: blur(12px);
+      border-bottom-color: var(--border-subtle);
+    }
+    .nav-inner {
+      min-height: 78px;
+      height: auto;
+      padding-top: 12px;
+      padding-bottom: 12px;
+    }
+    .brand-logo { min-width: 0; flex: 0 1 auto; }
+    .brand-logo-main {
+      font-size: clamp(1rem, 1.35vw, 1.25rem);
+      letter-spacing: 0.055em;
+      line-height: 1.15;
+    }
+    .brand-logo-tag {
+      font-size: 0.62rem;
+      letter-spacing: 0.16em;
+      line-height: 1.4;
+    }
+    .nav-links { gap: clamp(12px, 1.55vw, 24px); }
+    .nav-links a { font-size: 0.78rem; white-space: nowrap; }
+    .nav-actions { flex-shrink: 0; gap: 9px; }
+    .nav-actions .btn { padding: 10px 14px; font-size: 0.76rem; white-space: nowrap; }
+
+    footer.site-footer {
+      padding: 64px 0 34px;
+      overflow: hidden;
+    }
+    .footer-grid {
+      align-items: start;
+      gap: 34px 30px;
+      padding-bottom: 38px;
+    }
+    .footer-grid > div { min-width: 0; }
+    .footer-grid p { overflow-wrap: anywhere; }
+    .footer-col-title { line-height: 1.4; }
+    .footer-links { gap: 11px; line-height: 1.65; overflow-wrap: anywhere; }
+    .footer-links a { transition: color 0.2s ease; }
+    .footer-bottom { padding-top: 22px; line-height: 1.6; }
+    .footer-bottom > * { min-width: 0; }
+
+    @media (max-width: 1120px) {
+      .nav-links { gap: 12px; }
+      .nav-links a { font-size: 0.72rem; }
+      .nav-actions .btn { padding: 9px 11px; font-size: 0.7rem; }
+      .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 900px) {
+      .nav-inner { min-height: 70px; padding-top: 9px; padding-bottom: 9px; }
+      .brand-logo-main { font-size: 1.08rem; }
+      .brand-logo-tag { font-size: 0.57rem; letter-spacing: 0.13em; }
+      .nav-actions .btn { display: none; }
+      .mobile-menu-btn { flex: 0 0 42px; }
+    }
+    @media (max-width: 600px) {
+      .container { padding-left: 18px; padding-right: 18px; }
+      .nav-inner { min-height: 66px; gap: 12px; }
+      .brand-logo-main { font-size: 1rem; letter-spacing: 0.035em; }
+      .brand-logo-tag { font-size: 0.54rem; letter-spacing: 0.11em; }
+      footer.site-footer { padding: 48px 0 26px; }
+      .footer-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 28px;
+        padding-bottom: 30px;
+      }
+      .footer-grid > div:first-child p { max-width: 100% !important; }
+      .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+        font-size: 0.76rem;
+      }
+      .footer-links { font-size: 0.86rem; }
+    }
+
   </style>
 </head>
 <body class="editing-vocab" style="">
