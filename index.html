@@ -1773,6 +1773,56 @@
       .footer-links { font-size: 0.86rem; }
     }
 
+  
+    /* Prevent the company name from being clipped in the mobile header */
+    @media (max-width: 600px) {
+      header.site-header,
+      header.site-header .container,
+      header.site-header .nav-inner { overflow: visible; }
+      header.site-header .nav-inner {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+        min-height: 72px;
+        height: auto;
+        gap: 10px;
+      }
+      header.site-header .brand-logo {
+        display: flex;
+        flex: 1 1 auto;
+        min-width: 0;
+        max-width: calc(100% - 54px);
+        overflow: visible;
+      }
+      header.site-header .brand-logo-main {
+        display: block;
+        max-width: 100%;
+        white-space: normal;
+        overflow: visible;
+        text-overflow: clip;
+        overflow-wrap: normal;
+        font-size: clamp(0.82rem, 4.2vw, 1rem);
+        letter-spacing: 0.015em;
+        line-height: 1.2;
+      }
+      header.site-header .brand-logo-tag {
+        display: block;
+        white-space: normal;
+        font-size: 0.52rem;
+        letter-spacing: 0.09em;
+        line-height: 1.35;
+      }
+      header.site-header .nav-actions {
+        flex: 0 0 42px;
+        width: 42px;
+      }
+      header.site-header .mobile-menu-btn {
+        flex: 0 0 42px;
+        width: 42px;
+      }
+    }
+
   </style>
 </head>
 <body class="editing-vocab" style="">
