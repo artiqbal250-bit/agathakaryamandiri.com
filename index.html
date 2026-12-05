@@ -1,0 +1,3305 @@
+<!DOCTYPE html>
+<html lang="id" class="lenis"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agatha Karya Mandiri — Industri Furnitur Kayu &amp; Kerajinan Arsitektural</title>
+  <meta name="description" content="Agatha Karya Mandiri memproduksi furnitur kayu solid dan elemen interior arsitektural berkualitas ekspor untuk hunian, ruang komersial, dan proyek B2B.">
+  <meta name="keywords" content="Agatha Karya Mandiri, industri furnitur kayu, kayu jati solid, furnitur custom, interior arsitektural, proyek B2B, katalog kayu">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://agathakaryamandiri.example.com/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:url" content="https://agathakaryamandiri.example.com/">
+  <meta property="og:site_name" content="Agatha Karya Mandiri">
+  <meta property="og:title" content="Agatha Karya Mandiri — Industri Furnitur Kayu &amp; Kerajinan Arsitektural">
+  <meta property="og:description" content="Produksi furnitur kayu solid dan elemen interior arsitektural untuk hunian, ruang komersial, dan proyek B2B.">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://agathakaryamandiri.example.com/">
+  <meta name="twitter:title" content="Agatha Karya Mandiri — Industri Furnitur Kayu &amp; Kerajinan Arsitektural">
+  <meta name="twitter:description" content="Produksi furnitur kayu solid dan elemen interior arsitektural untuk hunian, komersial, dan proyek B2B.">
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Agatha Karya Mandiri",
+    "description": "Industri furnitur kayu solid dan elemen interior arsitektural untuk hunian, komersial, dan proyek B2B.",
+    "url": "https://agathakaryamandiri.example.com/",
+    "telephone": "+6280000000000",
+    "email": "halo@agathakaryamandiri.example.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Jl. Industri Kayu No. 18, Kecamatan Jati",
+      "addressLocality": "Kabupaten Kudus",
+      "addressRegion": "Jawa Tengah",
+      "postalCode": "59342",
+      "addressCountry": "ID"
+    },
+    "openingHours": "Mo-Sa 08:00-16:30"
+  }
+  </script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+
+  <!-- GSAP + ScrollTrigger + Lenis -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer="" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer="" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js" defer="" crossorigin="anonymous"></script>
+
+  <style>
+    :root {
+      --bg-ebony: #090706;
+      --bg-wood-dark: #120e0b;
+      --bg-wood-card: #191410;
+      --bg-wood-elevated: #221b16;
+      --surface-warm: #1e1713;
+      --text-primary: #f5f2ed;
+      --text-secondary: #c5bbb0;
+      --text-muted: #8f8478;
+      --accent-brass: #d4b275;
+      --accent-brass-bright: #e7cb95;
+      --accent-brass-dim: rgba(212, 178, 117, 0.16);
+      --border-subtle: rgba(245, 242, 237, 0.11);
+      --border-brass: rgba(212, 178, 117, 0.34);
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --container-max: 1320px;
+      --radius-sm: 4px;
+      --radius-md: 10px;
+      --radius-lg: 16px;
+      --transition-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-ebony);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    html.lenis, html.lenis body {
+      scroll-behavior: auto;
+    }
+
+    body {
+      background-color: var(--bg-ebony);
+      color: var(--text-primary);
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* Architectural grid & wood-grain ambiance */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background-image:
+        linear-gradient(to right, rgba(212, 178, 117, 0.035) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(212, 178, 117, 0.035) 1px, transparent 1px),
+        radial-gradient(circle at 80% 15%, rgba(212, 178, 117, 0.08), transparent 45%),
+        radial-gradient(circle at 15% 75%, rgba(122, 82, 46, 0.12), transparent 50%);
+      background-size: 84px 84px, 84px 84px, 100% 100%, 100% 100%;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin: 0 auto;
+      padding: 0 24px;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* Scroll Progress Bar */
+    .scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 2px;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent-brass), var(--accent-brass-bright));
+      z-index: 150;
+      transition: width 0.08s linear;
+    }
+
+    /* Preloader */
+    #preloader {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: #070504;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+    }
+
+    .preloader-brand {
+      font-family: var(--font-serif);
+      font-size: clamp(1.6rem, 3.5vw, 2.5rem);
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent-brass-bright);
+      text-align: center;
+      padding: 0 20px;
+    }
+
+    .preloader-sub {
+      font-size: 0.75rem;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .preloader-bar-wrap {
+      width: min(280px, 70vw);
+      height: 1px;
+      background: rgba(245, 242, 237, 0.14);
+      overflow: hidden;
+      margin-top: 6px;
+    }
+
+    .preloader-bar {
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, var(--accent-brass), var(--accent-brass-bright));
+      transform-origin: left center;
+      transform: scaleX(0);
+    }
+
+    /* Header & Navigation */
+    header.site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 100;
+      transition: background-color 0.35s var(--transition-smooth), border-color 0.35s var(--transition-smooth), backdrop-filter 0.35s var(--transition-smooth);
+      border-bottom: 1px solid transparent;
+    }
+
+    header.site-header.scrolled {
+      background: rgba(9, 7, 6, 0.9);
+      backdrop-filter: blur(14px);
+      border-bottom-color: var(--border-subtle);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 82px;
+      gap: 20px;
+    }
+
+    .brand-logo {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+
+    .brand-logo-main {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-primary);
+    }
+
+    .brand-logo-tag {
+      font-size: 0.65rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--accent-brass);
+      margin-top: 2px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.84rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+      transition: color 0.25s ease;
+      position: relative;
+      padding: 4px 0;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 1px;
+      background: var(--accent-brass);
+      transition: width 0.3s var(--transition-smooth);
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--accent-brass-bright);
+    }
+
+    .nav-links a:hover::after,
+    .nav-links a.active::after {
+      width: 100%;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: var(--radius-sm);
+      font-size: 0.84rem;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform 0.3s var(--transition-smooth), background-color 0.3s var(--transition-smooth), border-color 0.3s var(--transition-smooth), color 0.3s var(--transition-smooth), box-shadow 0.3s var(--transition-smooth);
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn:focus-visible,
+    button:focus-visible,
+    a:focus-visible,
+    input:focus-visible,
+    select:focus-visible,
+    textarea:focus-visible {
+      outline: 2px solid var(--accent-brass-bright);
+      outline-offset: 2px;
+    }
+
+    .btn-brass {
+      background: linear-gradient(135deg, var(--accent-brass), #b9914e);
+      color: #0e0a07;
+      font-weight: 600;
+      box-shadow: 0 8px 24px rgba(212, 178, 117, 0.18);
+    }
+
+    .btn-brass:hover {
+      background: linear-gradient(135deg, var(--accent-brass-bright), var(--accent-brass));
+      box-shadow: 0 12px 28px rgba(212, 178, 117, 0.28);
+    }
+
+    .btn-ghost {
+      background: rgba(245, 242, 237, 0.03);
+      border-color: var(--border-subtle);
+      color: var(--text-primary);
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--border-brass);
+      color: var(--accent-brass-bright);
+      background: rgba(212, 178, 117, 0.08);
+    }
+
+    .btn-sm {
+      padding: 8px 14px;
+      font-size: 0.75rem;
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      width: 42px;
+      height: 42px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-subtle);
+      background: rgba(255, 255, 255, 0.03);
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+    }
+
+    .mobile-menu-btn span {
+      width: 18px;
+      height: 1.5px;
+      background: var(--text-primary);
+      display: block;
+    }
+
+    /* Mobile Drawer */
+    .mobile-drawer {
+      position: fixed;
+      inset: 0;
+      background: rgba(9, 7, 6, 0.97);
+      backdrop-filter: blur(18px);
+      z-index: 120;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 24px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.35s var(--transition-smooth);
+    }
+
+    .mobile-drawer.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .mobile-drawer a {
+      font-family: var(--font-serif);
+      font-size: 1.85rem;
+      color: var(--text-primary);
+    }
+
+    .mobile-drawer-close {
+      position: absolute;
+      top: 24px;
+      right: 24px;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid var(--border-subtle);
+      background: transparent;
+      color: var(--text-primary);
+      font-size: 1.4rem;
+      cursor: pointer;
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      min-height: 100svh;
+      display: flex;
+      align-items: flex-end;
+      padding: 130px 0 76px;
+      overflow: hidden;
+    }
+
+    .hero-media {
+      position: absolute;
+      inset: -10% 0;
+      z-index: 0;
+    }
+
+    .hero-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(0.46) contrast(1.08) saturate(0.88);
+      will-change: transform;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background:
+        linear-gradient(90deg, rgba(9, 7, 6, 0.92) 0%, rgba(9, 7, 6, 0.68) 52%, rgba(9, 7, 6, 0.35) 100%),
+        linear-gradient(180deg, rgba(9, 7, 6, 0.45) 0%, rgba(9, 7, 6, 0.15) 45%, rgba(9, 7, 6, 0.96) 100%);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 790px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--accent-brass);
+      margin-bottom: 18px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 28px;
+      height: 1px;
+      background: var(--accent-brass);
+    }
+
+    h1.hero-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2.8rem, 6.2vw, 5.2rem);
+      font-weight: 500;
+      line-height: 1.04;
+      letter-spacing: -0.01em;
+      color: var(--text-primary);
+      margin-bottom: 22px;
+    }
+
+    h1.hero-title em {
+      font-style: italic;
+      color: var(--accent-brass-bright);
+    }
+
+    .hero-desc {
+      font-size: clamp(1rem, 1.35vw, 1.15rem);
+      color: var(--text-secondary);
+      max-width: 620px;
+      margin-bottom: 34px;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 52px;
+    }
+
+    .hero-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+      padding-top: 28px;
+      border-top: 1px solid var(--border-subtle);
+      max-width: 680px;
+    }
+
+    .metric-val {
+      font-family: var(--font-serif);
+      font-size: clamp(1.9rem, 3.2vw, 2.7rem);
+      font-weight: 600;
+      color: var(--accent-brass-bright);
+      line-height: 1.1;
+    }
+
+    .metric-label {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    /* Section Base */
+    section.band {
+      padding: 104px 0;
+      position: relative;
+      z-index: 2;
+    }
+
+    section.band-alt {
+      background: linear-gradient(180deg, rgba(18, 14, 11, 0.72) 0%, rgba(12, 9, 7, 0.92) 100%);
+      border-top: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .section-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 24px;
+      margin-bottom: 52px;
+    }
+
+    .section-header-center {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 56px;
+      display: block;
+    }
+
+    .section-header-center .eyebrow {
+      justify-content: center;
+    }
+
+    h2.section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2.2rem, 4.2vw, 3.45rem);
+      font-weight: 500;
+      line-height: 1.1;
+      color: var(--text-primary);
+    }
+
+    h2.section-title em {
+      font-style: italic;
+      color: var(--accent-brass);
+    }
+
+    .section-lead {
+      max-width: 520px;
+      color: var(--text-secondary);
+      font-size: 0.98rem;
+    }
+
+    .section-header-center .section-lead {
+      margin: 14px auto 0;
+    }
+
+    /* Architectural Profile & Craftsmanship */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 54px;
+      align-items: center;
+    }
+
+    .about-visual {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-wood-card);
+      aspect-ratio: 4 / 4.6;
+    }
+
+    .about-visual img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.8s var(--transition-smooth);
+    }
+
+    .about-visual:hover img {
+      transform: scale(1.04);
+    }
+
+    .about-badge-floating {
+      position: absolute;
+      bottom: 22px;
+      left: 22px;
+      right: 22px;
+      background: rgba(12, 9, 7, 0.88);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border-brass);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .about-badge-title {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      color: var(--accent-brass-bright);
+    }
+
+    .about-badge-desc {
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+    }
+
+    .about-pillars {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin-top: 28px;
+    }
+
+    .pillar-card {
+      background: var(--bg-wood-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      transition: transform 0.35s var(--transition-smooth), border-color 0.35s var(--transition-smooth), background-color 0.35s var(--transition-smooth);
+    }
+
+    .pillar-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--border-brass);
+      background: var(--bg-wood-elevated);
+    }
+
+    .pillar-num {
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      color: var(--accent-brass);
+      margin-bottom: 6px;
+    }
+
+    .pillar-card h3 {
+      font-size: 1rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: var(--text-primary);
+    }
+
+    .pillar-card p {
+      font-size: 0.87rem;
+      color: var(--text-secondary);
+    }
+
+    /* Filter & Search Bar */
+    .catalog-controls {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .filter-btn {
+      padding: 9px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--border-subtle);
+      background: rgba(255, 255, 255, 0.02);
+      color: var(--text-secondary);
+      font-size: 0.82rem;
+      letter-spacing: 0.04em;
+      cursor: pointer;
+      transition: all 0.28s var(--transition-smooth);
+    }
+
+    .filter-btn:hover {
+      border-color: var(--border-brass);
+      color: var(--text-primary);
+    }
+
+    .filter-btn.active {
+      background: var(--accent-brass);
+      border-color: var(--accent-brass);
+      color: #0d0906;
+      font-weight: 600;
+    }
+
+    .catalog-search-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex: 1;
+      max-width: 360px;
+      min-width: 240px;
+    }
+
+    .catalog-search-input {
+      width: 100%;
+      padding: 10px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--border-subtle);
+      background: rgba(9, 7, 6, 0.75);
+      color: var(--text-primary);
+      font-size: 0.86rem;
+      transition: border-color 0.25s ease;
+    }
+
+    .catalog-search-input:focus {
+      outline: none;
+      border-color: var(--accent-brass);
+    }
+
+    .catalog-status-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .catalog-empty {
+      display: none;
+      text-align: center;
+      padding: 56px 24px;
+      background: var(--bg-wood-card);
+      border: 1px dashed var(--border-brass);
+      border-radius: var(--radius-md);
+      color: var(--text-secondary);
+      margin-bottom: 24px;
+    }
+
+    .catalog-empty.visible {
+      display: block;
+    }
+
+    /* Product Catalog */
+    .catalog-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .product-card {
+      background: var(--bg-wood-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.4s var(--transition-smooth), border-color 0.4s var(--transition-smooth), box-shadow 0.4s var(--transition-smooth);
+    }
+
+    .product-card.is-hidden {
+      display: none;
+    }
+
+    .product-card:hover {
+      transform: translateY(-7px);
+      border-color: var(--border-brass);
+      box-shadow: 0 22px 44px rgba(0, 0, 0, 0.55);
+    }
+
+    .product-media {
+      position: relative;
+      aspect-ratio: 4 / 3.3;
+      overflow: hidden;
+      background: #0d0a08;
+    }
+
+    .product-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.65s var(--transition-smooth), filter 0.65s var(--transition-smooth);
+    }
+
+    .product-card:hover .product-media img {
+      transform: scale(1.07);
+      filter: brightness(0.76);
+    }
+
+    .product-badge-lead {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(9, 7, 6, 0.82);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--border-subtle);
+      font-size: 0.68rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-brass-bright);
+      z-index: 2;
+    }
+
+    .product-hover-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 35%, rgba(9, 7, 6, 0.92) 100%);
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 16px;
+      opacity: 0;
+      transform: translateY(8px);
+      transition: opacity 0.35s var(--transition-smooth), transform 0.35s var(--transition-smooth);
+    }
+
+    .product-card:hover .product-hover-overlay,
+    .product-card:focus-within .product-hover-overlay {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .product-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .product-cat {
+      font-size: 0.72rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent-brass);
+      margin-bottom: 6px;
+    }
+
+    .product-title {
+      font-family: var(--font-serif);
+      font-size: 1.42rem;
+      font-weight: 600;
+      line-height: 1.2;
+      margin-bottom: 8px;
+      color: var(--text-primary);
+    }
+
+    .product-summary {
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+      margin-bottom: 16px;
+      flex: 1;
+    }
+
+    .product-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 14px;
+      border-top: 1px solid var(--border-subtle);
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .product-spec-link {
+      color: var(--accent-brass-bright);
+      font-weight: 500;
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 0.82rem;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    /* Materials & Finishes */
+    .materials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .material-card {
+      background: var(--bg-wood-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.38s var(--transition-smooth), border-color 0.38s var(--transition-smooth);
+    }
+
+    .material-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--border-brass);
+    }
+
+    .swatch-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .swatch-dot {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.5);
+      cursor: pointer;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      position: relative;
+    }
+
+    .swatch-dot:hover,
+    .swatch-dot.selected {
+      transform: scale(1.14);
+      box-shadow: 0 0 0 2px var(--bg-wood-card), 0 0 0 4px var(--accent-brass-bright);
+    }
+
+    .swatch-selected-label {
+      font-size: 0.76rem;
+      color: var(--accent-brass);
+      margin-bottom: 12px;
+      min-height: 1.2em;
+    }
+
+    .material-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.5rem;
+      color: var(--text-primary);
+      margin-bottom: 8px;
+    }
+
+    .material-card p {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      margin-bottom: 16px;
+    }
+
+    .spec-list {
+      list-style: none;
+      border-top: 1px solid var(--border-subtle);
+      padding-top: 14px;
+      display: grid;
+      gap: 8px;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-bottom: 20px;
+      flex: 1;
+    }
+
+    .spec-list li strong {
+      color: var(--text-primary);
+      font-weight: 500;
+    }
+
+    /* Production Pipeline */
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .process-step {
+      background: var(--bg-wood-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 26px 22px;
+      position: relative;
+      transition: transform 0.35s var(--transition-smooth), border-color 0.35s var(--transition-smooth);
+    }
+
+    .process-step:hover {
+      transform: translateY(-5px);
+      border-color: var(--border-brass);
+    }
+
+    .step-code {
+      font-family: var(--font-serif);
+      font-size: 2rem;
+      color: var(--accent-brass);
+      line-height: 1;
+      margin-bottom: 14px;
+    }
+
+    .process-step h3 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .process-step p {
+      font-size: 0.87rem;
+      color: var(--text-secondary);
+    }
+
+    /* Portfolio / B2B Projects */
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .project-card {
+      position: relative;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border-subtle);
+      aspect-ratio: 4 / 3.2;
+      background: var(--bg-wood-card);
+    }
+
+    .project-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.7s var(--transition-smooth), filter 0.7s var(--transition-smooth);
+      filter: brightness(0.72);
+    }
+
+    .project-card:hover img {
+      transform: scale(1.06);
+      filter: brightness(0.5);
+    }
+
+    .project-caption {
+      position: absolute;
+      inset: auto 0 0 0;
+      padding: 24px;
+      background: linear-gradient(180deg, transparent 0%, rgba(9, 7, 6, 0.95) 100%);
+    }
+
+    .project-tag {
+      font-size: 0.72rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent-brass);
+      margin-bottom: 4px;
+    }
+
+    .project-caption h3 {
+      font-family: var(--font-serif);
+      font-size: 1.45rem;
+      color: var(--text-primary);
+      margin-bottom: 4px;
+    }
+
+    .project-caption p {
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+    }
+
+    /* Testimonials */
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .quote-card {
+      background: var(--bg-wood-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 22px;
+      transition: border-color 0.35s var(--transition-smooth), transform 0.35s var(--transition-smooth);
+    }
+
+    .quote-card:hover {
+      border-color: var(--border-brass);
+      transform: translateY(-4px);
+    }
+
+    .quote-mark {
+      font-family: var(--font-serif);
+      font-size: 2.2rem;
+      line-height: 1;
+      color: var(--accent-brass);
+      margin-bottom: 8px;
+    }
+
+    .quote-text {
+      font-size: 0.94rem;
+      color: var(--text-secondary);
+      font-style: italic;
+    }
+
+    .quote-author {
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: var(--text-primary);
+    }
+
+    .quote-role {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* FAQ Accordion */
+    .faq-wrap {
+      max-width: 860px;
+      margin: 0 auto;
+      display: grid;
+      gap: 14px;
+    }
+
+    .faq-item {
+      background: var(--bg-wood-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .faq-trigger {
+      width: 100%;
+      text-align: left;
+      padding: 20px 24px;
+      background: transparent;
+      border: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      font-size: 0.98rem;
+      font-weight: 500;
+      color: var(--text-primary);
+      cursor: pointer;
+    }
+
+    .faq-icon {
+      font-size: 1.25rem;
+      color: var(--accent-brass);
+      transition: transform 0.3s var(--transition-smooth);
+      flex-shrink: 0;
+    }
+
+    .faq-item.open .faq-icon {
+      transform: rotate(45deg);
+    }
+
+    .faq-panel {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s var(--transition-smooth);
+    }
+
+    .faq-panel-inner {
+      padding: 0 24px 22px;
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      border-top: 1px solid rgba(245, 242, 237, 0.05);
+      padding-top: 14px;
+    }
+
+    /* RFQ & Contact Section */
+    .rfq-grid {
+      display: grid;
+      grid-template-columns: 0.92fr 1.08fr;
+      gap: 44px;
+      align-items: start;
+    }
+
+    .contact-card {
+      background: var(--bg-wood-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+    }
+
+    .contact-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.7rem;
+      margin-bottom: 12px;
+      color: var(--accent-brass-bright);
+    }
+
+    .contact-list {
+      list-style: none;
+      display: grid;
+      gap: 18px;
+      margin-top: 24px;
+    }
+
+    .contact-list li {
+      border-bottom: 1px solid var(--border-subtle);
+      padding-bottom: 14px;
+    }
+
+    .contact-list li:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .contact-label {
+      display: block;
+      font-size: 0.72rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent-brass);
+      margin-bottom: 4px;
+    }
+
+    .contact-val {
+      font-size: 0.94rem;
+      color: var(--text-primary);
+    }
+
+    .rfq-form {
+      background: var(--bg-wood-card);
+      border: 1px solid var(--border-brass);
+      border-radius: var(--radius-lg);
+      padding: 34px;
+    }
+
+    .rfq-form h3 {
+      font-family: var(--font-serif);
+      font-size: 1.8rem;
+      margin-bottom: 8px;
+    }
+
+    .rfq-form-sub {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      margin-bottom: 24px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+      margin-bottom: 7px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-subtle);
+      background: rgba(9, 7, 6, 0.72);
+      color: var(--text-primary);
+      font-size: 0.92rem;
+      transition: border-color 0.25s ease;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--accent-brass);
+    }
+
+    /* Multi-Item RFQ Cart Box */
+    .rfq-cart-box {
+      background: rgba(9, 7, 6, 0.65);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      margin-bottom: 18px;
+    }
+
+    .rfq-cart-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      font-size: 0.78rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent-brass);
+    }
+
+    .rfq-cart-list {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+    }
+
+    .rfq-cart-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 12px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      font-size: 0.84rem;
+    }
+
+    .rfq-cart-remove {
+      background: transparent;
+      border: none;
+      color: #e28b8b;
+      cursor: pointer;
+      font-size: 0.8rem;
+      padding: 2px 6px;
+    }
+
+    .rfq-action-group {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .form-status {
+      margin-top: 14px;
+      padding: 14px 16px;
+      border-radius: var(--radius-sm);
+      font-size: 0.88rem;
+      display: none;
+      white-space: pre-line;
+    }
+
+    .form-status.success {
+      display: block;
+      background: rgba(66, 133, 91, 0.16);
+      border: 1px solid rgba(114, 198, 143, 0.4);
+      color: #c7f0d4;
+    }
+
+    /* Footer */
+    footer.site-footer {
+      background: #060504;
+      border-top: 1px solid var(--border-subtle);
+      padding: 76px 0 96px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1fr;
+      gap: 36px;
+      padding-bottom: 48px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .footer-col-title {
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent-brass);
+      margin-bottom: 16px;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+    }
+
+    .footer-links a:hover {
+      color: var(--accent-brass-bright);
+    }
+
+    .footer-bottom {
+      padding-top: 26px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    /* Product Spec Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(5, 4, 3, 0.82);
+      backdrop-filter: blur(8px);
+      z-index: 200;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      width: 100%;
+      max-width: 720px;
+      background: var(--bg-wood-card);
+      border: 1px solid var(--border-brass);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: 0 30px 70px rgba(0, 0, 0, 0.75);
+      max-height: 90vh;
+      overflow-y: auto;
+    }
+
+    .modal-top-img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+    }
+
+    .modal-content {
+      padding: 28px;
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 14px;
+    }
+
+    .modal-close {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid var(--border-subtle);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--text-primary);
+      font-size: 1.2rem;
+      cursor: pointer;
+    }
+
+    .modal-specs-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin: 18px 0 24px;
+    }
+
+    .modal-spec-box {
+      background: rgba(9, 7, 6, 0.65);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+      font-size: 0.84rem;
+    }
+
+    .modal-spec-box span {
+      display: block;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--accent-brass);
+      margin-bottom: 3px;
+    }
+
+    /* Floating Quick Actions (Left Bottom so it never collides with Right Vocab Toolbar) */
+    .floating-left-actions {
+      position: fixed;
+      left: 20px;
+      bottom: 20px;
+      z-index: 290;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .float-btn {
+      height: 44px;
+      padding: 0 16px;
+      border-radius: 999px;
+      background: rgba(16, 12, 9, 0.94);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--border-brass);
+      color: var(--text-primary);
+      font-size: 0.78rem;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.55);
+      transition: transform 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+    }
+
+    .float-btn:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent-brass-bright);
+      color: var(--accent-brass-bright);
+    }
+
+    .float-btn.back-top {
+      width: 44px;
+      padding: 0;
+      justify-content: center;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .float-btn.back-top.visible {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    /* Vocabulary Editor Toolbar */
+    .vocab-toolbar {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 300;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      background: rgba(16, 12, 9, 0.94);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--border-brass);
+      border-radius: 999px;
+      padding: 8px 12px;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.65);
+    }
+
+    .vocab-pill-btn {
+      padding: 7px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--border-subtle);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--text-primary);
+      font-size: 0.76rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.22s ease;
+    }
+
+    .vocab-pill-btn:hover {
+      border-color: var(--accent-brass);
+      color: var(--accent-brass-bright);
+    }
+
+    .vocab-pill-btn.primary {
+      background: var(--accent-brass);
+      color: #0b0806;
+      border-color: var(--accent-brass);
+      font-weight: 600;
+    }
+
+    .vocab-pill-btn.active-edit {
+      background: #2f7d52;
+      border-color: #6fd39b;
+      color: #ffffff;
+    }
+
+    .vocab-toast {
+      position: fixed;
+      right: 20px;
+      bottom: 76px;
+      z-index: 310;
+      background: rgba(22, 17, 13, 0.96);
+      border: 1px solid var(--accent-brass);
+      color: var(--accent-brass-bright);
+      padding: 9px 15px;
+      border-radius: var(--radius-sm);
+      font-size: 0.8rem;
+      opacity: 0;
+      transform: translateY(8px);
+      pointer-events: none;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+    }
+
+    .vocab-toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    body.editing-vocab [data-edit] {
+      outline: 1px dashed rgba(231, 203, 149, 0.75);
+      outline-offset: 3px;
+      border-radius: 3px;
+      cursor: text;
+    }
+
+    body.editing-vocab [data-edit]:focus {
+      outline: 2px solid var(--accent-brass-bright);
+      background: rgba(212, 178, 117, 0.1);
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 1120px) {
+      .catalog-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .process-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .footer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 900px) {
+      .nav-links, .nav-actions .btn-ghost {
+        display: none;
+      }
+      .mobile-menu-btn {
+        display: flex;
+      }
+      .about-grid,
+      .rfq-grid,
+      .materials-grid,
+      .portfolio-grid,
+      .testimonials-grid {
+        grid-template-columns: 1fr;
+      }
+      .form-row,
+      .modal-specs-grid,
+      .rfq-action-group {
+        grid-template-columns: 1fr;
+      }
+      .floating-left-actions {
+        bottom: 78px;
+        left: 12px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .catalog-grid,
+      .process-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero-metrics {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+      .about-pillars {
+        grid-template-columns: 1fr;
+      }
+      .vocab-toolbar {
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        border-radius: var(--radius-md);
+        justify-content: center;
+      }
+      .floating-left-actions {
+        bottom: 112px;
+      }
+    }
+  </style>
+</head>
+<body class="editing-vocab" style="">
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true" style="width: 100%;"></div>
+
+  <!-- Preloader -->
+  <div id="preloader" aria-hidden="true" style="opacity: 0; transition: opacity 0.4s; pointer-events: none; visibility: hidden;">
+    <div class="preloader-brand" data-edit="preloader_brand" contenteditable="true">Agatha Karya Mandiri</div>
+    <div class="preloader-sub" data-edit="preloader_sub" contenteditable="true">Architectural Woodcraft &amp; Solid Timber</div>
+    <div class="preloader-bar-wrap">
+      <div class="preloader-bar" id="preloaderBar" style="translate: none; rotate: none; scale: none; transform: translate(0px, 0px);"></div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header scrolled" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-logo">
+        <span class="brand-logo-main" data-edit="brand_name" contenteditable="true">Agatha Karya Mandiri</span>
+        <span class="brand-logo-tag" data-edit="brand_tag" contenteditable="true">Industri Kayu &amp; Interior</span>
+      </a>
+
+      <nav aria-label="Navigasi Utama">
+        <ul class="nav-links" id="desktopNavLinks">
+          <li><a href="#profil" data-edit="nav_about" class="" contenteditable="true">Profil</a></li>
+          <li><a href="#katalog" data-edit="nav_catalog" class="" contenteditable="true">Katalog</a></li>
+          <li><a href="#material" data-edit="nav_material" class="" contenteditable="true">Material</a></li>
+          <li><a href="#produksi" data-edit="nav_process" class="" contenteditable="true">Produksi</a></li>
+          <li><a href="#portofolio" data-edit="nav_portfolio" class="" contenteditable="true">Proyek</a></li>
+          <li><a href="#kontak" data-edit="nav_contact" class="" contenteditable="true">Kontak</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-ghost" id="openCatalogQuickBtn" data-edit="nav_btn_spec" contenteditable="true">Spesifikasi</button>
+        <a href="#rfq" class="btn btn-brass" data-edit="nav_btn_rfq" contenteditable="true">Minta Penawaran</a>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuOpen" aria-label="Buka Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <button type="button" class="mobile-drawer-close" id="mobileDrawerClose" aria-label="Tutup Menu">×</button>
+    <a href="#profil" class="drawer-link">Profil</a>
+    <a href="#katalog" class="drawer-link">Katalog</a>
+    <a href="#material" class="drawer-link">Material</a>
+    <a href="#produksi" class="drawer-link">Produksi</a>
+    <a href="#portofolio" class="drawer-link">Proyek</a>
+    <a href="#faq" class="drawer-link">FAQ</a>
+    <a href="#rfq" class="btn btn-brass drawer-link">Minta Penawaran</a>
+  </div>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero" aria-label="Hero Utama">
+      <div class="hero-media">
+        <img id="heroParallaxImg" src="https://images.unsplash.com/photo-1615873968403-89e068629265?auto=format&amp;fit=crop&amp;w=1800&amp;q=85" alt="Interior ruang tamu dengan furnitur kayu solid dan pencahayaan hangat Agatha Karya Mandiri" style="translate: none; rotate: none; scale: none; transform: translate(0%, 14%);">
+      </div>
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-content">
+        <div class="eyebrow gsap-hero" data-edit="hero_eyebrow" style="" contenteditable="true">Kiln-Dried Solid Timber &amp; Bespoke Millwork</div>
+        <h1 class="hero-title gsap-hero" data-edit="hero_title" style="" contenteditable="true">
+          Presisi Kayu Solid untuk <em>Ruang Arsitektural</em> Berkelas
+        </h1>
+        <p class="hero-desc gsap-hero" data-edit="hero_desc" style="" contenteditable="true">
+          Agatha Karya Mandiri merancang dan memproduksi furnitur kayu pilihan, panel dinding arsitektural, serta perlengkapan interior komersial dengan kendali kadar air kiln-dry dan presisi pertukangan terukur.
+        </p>
+        <div class="hero-cta-row gsap-hero" style="">
+          <a href="#katalog" class="btn btn-brass" data-edit="hero_cta_primary" contenteditable="true">Jelajahi Katalog</a>
+          <a href="#rfq" class="btn btn-ghost" data-edit="hero_cta_secondary" contenteditable="true">Konsultasi Proyek B2B</a>
+        </div>
+
+        <div class="hero-metrics gsap-hero" style="">
+          <div>
+            <div class="metric-val"><span class="counter-num" data-target="18" data-suffix="+">18+</span></div>
+            <div class="metric-label" data-edit="metric_1" contenteditable="true">Tahun Pengalaman Pengolahan Kayu</div>
+          </div>
+          <div>
+            <div class="metric-val"><span class="counter-num" data-target="420" data-suffix="+">420+</span></div>
+            <div class="metric-label" data-edit="metric_2" contenteditable="true">Proyek Hunian, Hotel &amp; Komersial</div>
+          </div>
+          <div>
+            <div class="metric-val"><span class="counter-num" data-target="10" data-suffix="%">10%</span></div>
+            <div class="metric-label" data-edit="metric_3" contenteditable="true">Target Kadar Air Kiln-Dry Maksimal</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Profile & Craftsmanship Section -->
+    <section class="band" id="profil">
+      <div class="container about-grid">
+        <div class="about-visual gsap-reveal" style="">
+          <img src="https://images.unsplash.com/photo-1581092334651-ddf26d9a09d0?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Proses pengerjaan detail kayu solid di workshop Agatha Karya Mandiri">
+          <div class="about-badge-floating">
+            <div>
+              <div class="about-badge-title" data-edit="about_badge_title" contenteditable="true">Standar Ekspor &amp; Kontrak Arsitek</div>
+              <div class="about-badge-desc" data-edit="about_badge_desc" contenteditable="true">Sambungan mortise-tenon, finishing rendah VOC, dan dokumentasi teknis lengkap.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="gsap-reveal" style="">
+          <div class="eyebrow" data-edit="about_eyebrow" contenteditable="true">Tentang Agatha Karya Mandiri</div>
+          <h2 class="section-title" data-edit="about_title" contenteditable="true">
+            Memadukan Kehangatan Serat Kayu dan <em>Akurasi Industri</em>
+          </h2>
+          <p class="section-lead" style="margin-top: 16px;" data-edit="about_lead" contenteditable="true">
+            Kami bekerja sama dengan arsitek, desainer interior, pengembang properti, dan pemilik ruang privat untuk menghadirkan furnitur kayu yang kokoh lintas generasi. Setiap papan diseleksi berdasarkan densitas serat, kestabilan dimensi, dan keselarasan estetika ruang.
+          </p>
+
+          <div class="about-pillars">
+            <div class="pillar-card">
+              <div class="pillar-num">01</div>
+              <h3 data-edit="pillar_1_title" contenteditable="true">Seleksi Kayu Legal &amp; Matang</h3>
+              <p data-edit="pillar_1_desc" contenteditable="true">Menggunakan bahan baku bersumber terkelola dengan pengeringan oven terkontrol agar tahan retak dan muai-susut ekstrem.</p>
+            </div>
+            <div class="pillar-card">
+              <div class="pillar-num">02</div>
+              <h3 data-edit="pillar_2_title" contenteditable="true">Konstruksi Struktural Kuat</h3>
+              <p data-edit="pillar_2_desc" contenteditable="true">Mengutamakan sambungan presisi, penguatan rangka internal, serta toleransi ukuran ketat untuk instalasi lapangan.</p>
+            </div>
+            <div class="pillar-card">
+              <div class="pillar-num">03</div>
+              <h3 data-edit="pillar_3_title" contenteditable="true">Custom Sesuai Gambar Kerja</h3>
+              <p data-edit="pillar_3_desc" contenteditable="true">Mendukung penyesuaian dimensi, profil tepi, perangkat keras, dan sampel warna finishing sesuai kebutuhan proyek.</p>
+            </div>
+            <div class="pillar-card">
+              <div class="pillar-num">04</div>
+              <h3 data-edit="pillar_4_title" contenteditable="true">Kapasitas Produksi Terjadwal</h3>
+              <p data-edit="pillar_4_desc" contenteditable="true">Alur kerja terukur dari pemotongan CNC, pengamplasan bertahap, hingga inspeksi akhir sebelum pengemasan aman.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Catalog Section -->
+    <section class="band band-alt" id="katalog">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="eyebrow" data-edit="cat_eyebrow" contenteditable="true">Koleksi Unggulan</div>
+            <h2 class="section-title" data-edit="cat_title" contenteditable="true">Katalog Furnitur &amp; <em>Elemen Kayu</em></h2>
+          </div>
+          <p class="section-lead" data-edit="cat_lead" contenteditable="true">
+            Saring koleksi berdasarkan kategori atau cari spesifikasi kayu tertentu, lalu buka detail teknis atau tambahkan langsung ke daftar penawaran.
+          </p>
+        </div>
+
+        <div class="catalog-controls">
+          <div class="filter-bar" role="tablist" aria-label="Filter Kategori Produk">
+            <button type="button" class="filter-btn active" data-filter="all">Semua Koleksi (8)</button>
+            <button type="button" class="filter-btn" data-filter="dining">Meja &amp; Kursi Makan</button>
+            <button type="button" class="filter-btn" data-filter="lounge">Ruang Tamu &amp; Lounge</button>
+            <button type="button" class="filter-btn" data-filter="storage">Kabinet &amp; Kredensa</button>
+            <button type="button" class="filter-btn" data-filter="architectural">Panel &amp; Arsitektural</button>
+          </div>
+
+          <div class="catalog-search-wrap">
+            <input type="search" id="catalogSearchInput" class="catalog-search-input" placeholder="Cari nama produk, jati, walnut, panel..." aria-label="Cari produk dalam katalog">
+          </div>
+        </div>
+
+        <div class="catalog-status-bar">
+          <span id="catalogCountLabel">Menampilkan 8 dari 8 koleksi</span>
+          <span>Klik kartu untuk spesifikasi teknis atau tambah ke RFQ</span>
+        </div>
+
+        <div class="catalog-empty" id="catalogEmptyState">
+          <p style="margin-bottom: 14px;">Tidak ada produk yang cocok dengan kata kunci atau kategori yang dipilih.</p>
+          <button type="button" class="btn btn-ghost btn-sm" id="resetCatalogFilterBtn">Tampilkan Semua Koleksi</button>
+        </div>
+
+        <div class="catalog-grid" id="catalogGrid">
+          <!-- Card 1 -->
+          <article class="product-card" data-category="dining" data-product-id="akm-01">
+            <div class="product-media">
+              <span class="product-badge-lead">Lead Time: 3–4 Minggu</span>
+              <img src="https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Meja Makan Solid Jati Arjuna">
+              <div class="product-hover-overlay">
+                <button type="button" class="btn btn-brass btn-sm open-spec-btn">Spesifikasi</button>
+                <button type="button" class="btn btn-ghost btn-sm quick-add-rfq-btn">+ RFQ</button>
+              </div>
+            </div>
+            <div class="product-body">
+              <div class="product-cat">Meja &amp; Kursi Makan</div>
+              <h3 class="product-title" data-edit="prod_1_title" contenteditable="true">Meja Makan Solid Jati Arjuna</h3>
+              <p class="product-summary" data-edit="prod_1_desc" contenteditable="true">Daun meja kayu jati solid tebal 42 mm dengan bevel halus dan kaki penyangga simetris untuk 6–8 kursi.</p>
+              <div class="product-meta">
+                <span>Jati Grade A</span>
+                <button type="button" class="product-spec-link open-spec-btn">Detail Teknis</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="product-card" data-category="lounge" data-product-id="akm-02">
+            <div class="product-media">
+              <span class="product-badge-lead">Lead Time: 3 Minggu</span>
+              <img src="https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Kursi Lounge Kayu &amp; Kulit Sadle">
+              <div class="product-hover-overlay">
+                <button type="button" class="btn btn-brass btn-sm open-spec-btn">Spesifikasi</button>
+                <button type="button" class="btn btn-ghost btn-sm quick-add-rfq-btn">+ RFQ</button>
+              </div>
+            </div>
+            <div class="product-body">
+              <div class="product-cat">Ruang Tamu &amp; Lounge</div>
+              <h3 class="product-title" data-edit="prod_2_title" contenteditable="true">Kursi Lounge Rangka Kayu Svarna</h3>
+              <p class="product-summary" data-edit="prod_2_desc" contenteditable="true">Sudut sandaran ergonomis dengan rangka kayu keras dibentuk presisi dan bantalan busa berdensitas tinggi.</p>
+              <div class="product-meta">
+                <span>Sungkai / Jati</span>
+                <button type="button" class="product-spec-link open-spec-btn">Detail Teknis</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="product-card" data-category="storage" data-product-id="akm-03">
+            <div class="product-media">
+              <span class="product-badge-lead">Lead Time: 4 Minggu</span>
+              <img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Kredensa &amp; Kabinet Media Kayu Gelap">
+              <div class="product-hover-overlay">
+                <button type="button" class="btn btn-brass btn-sm open-spec-btn">Spesifikasi</button>
+                <button type="button" class="btn btn-ghost btn-sm quick-add-rfq-btn">+ RFQ</button>
+              </div>
+            </div>
+            <div class="product-body">
+              <div class="product-cat">Kabinet &amp; Kredensa</div>
+              <h3 class="product-title" data-edit="prod_3_title" contenteditable="true">Kredensa Kisi Kayu &amp; Kuningan</h3>
+              <p class="product-summary" data-edit="prod_3_desc" contenteditable="true">Pintu kisi vertikal yang menyamarkan ventilasi perangkat audio-visual dengan engsel soft-close senyap.</p>
+              <div class="product-meta">
+                <span>Walnut / Mahoni</span>
+                <button type="button" class="product-spec-link open-spec-btn">Detail Teknis</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="product-card" data-category="architectural" data-product-id="akm-04">
+            <div class="product-media">
+              <span class="product-badge-lead">Made to Order</span>
+              <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Partisi &amp; Dinding Kisi Kayu Arsitektural">
+              <div class="product-hover-overlay">
+                <button type="button" class="btn btn-brass btn-sm open-spec-btn">Spesifikasi</button>
+                <button type="button" class="btn btn-ghost btn-sm quick-add-rfq-btn">+ RFQ</button>
+              </div>
+            </div>
+            <div class="product-body">
+              <div class="product-cat">Panel &amp; Arsitektural</div>
+              <h3 class="product-title" data-edit="prod_4_title" contenteditable="true">Sistem Slat &amp; Partisi Kayu</h3>
+              <p class="product-summary" data-edit="prod_4_desc" contenteditable="true">Modul kisi kayu modular untuk pembatas ruangan, fasad interior lobi, serta akustik ruang rapat.</p>
+              <div class="product-meta">
+                <span>Custom Modular</span>
+                <button type="button" class="product-spec-link open-spec-btn">Detail Teknis</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="product-card" data-category="dining" data-product-id="akm-05">
+            <div class="product-media">
+              <span class="product-badge-lead">Lead Time: 3 Minggu</span>
+              <img src="https://images.unsplash.com/photo-1538688525198-9b88f6f53126?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Kursi Makan Kayu Solid Sandaran Lengkung">
+              <div class="product-hover-overlay">
+                <button type="button" class="btn btn-brass btn-sm open-spec-btn">Spesifikasi</button>
+                <button type="button" class="btn btn-ghost btn-sm quick-add-rfq-btn">+ RFQ</button>
+              </div>
+            </div>
+            <div class="product-body">
+              <div class="product-cat">Meja &amp; Kursi Makan</div>
+              <h3 class="product-title" data-edit="prod_5_title" contenteditable="true">Kursi Makan Lengkung Kalimasada</h3>
+              <p class="product-summary" data-edit="prod_5_desc" contenteditable="true">Sandaran punggung melengkung satu garis yang ringan dipandang namun kokoh untuk penggunaan intensif.</p>
+              <div class="product-meta">
+                <span>Jati Solid</span>
+                <button type="button" class="product-spec-link open-spec-btn">Detail Teknis</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="product-card" data-category="lounge" data-product-id="akm-06">
+            <div class="product-media">
+              <span class="product-badge-lead">Lead Time: 2–3 Minggu</span>
+              <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Sofa &amp; Meja Kopi Kayu Ruang Tamu">
+              <div class="product-hover-overlay">
+                <button type="button" class="btn btn-brass btn-sm open-spec-btn">Spesifikasi</button>
+                <button type="button" class="btn btn-ghost btn-sm quick-add-rfq-btn">+ RFQ</button>
+              </div>
+            </div>
+            <div class="product-body">
+              <div class="product-cat">Ruang Tamu &amp; Lounge</div>
+              <h3 class="product-title" data-edit="prod_6_title" contenteditable="true">Meja Kopi Rendah Tray Kayu</h3>
+              <p class="product-summary" data-edit="prod_6_desc" contenteditable="true">Permukaan meja rendah dengan bibir penahan halus dan rak bawah untuk majalah serta aksesori ruang.</p>
+              <div class="product-meta">
+                <span>Mahoni / Jati</span>
+                <button type="button" class="product-spec-link open-spec-btn">Detail Teknis</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 7 -->
+          <article class="product-card" data-category="storage" data-product-id="akm-07">
+            <div class="product-media">
+              <span class="product-badge-lead">Lead Time: 4 Minggu</span>
+              <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Ranjang &amp; Nakas Kayu Solid Kamar Tidur">
+              <div class="product-hover-overlay">
+                <button type="button" class="btn btn-brass btn-sm open-spec-btn">Spesifikasi</button>
+                <button type="button" class="btn btn-ghost btn-sm quick-add-rfq-btn">+ RFQ</button>
+              </div>
+            </div>
+            <div class="product-body">
+              <div class="product-cat">Kabinet &amp; Kredensa</div>
+              <h3 class="product-title" data-edit="prod_7_title" contenteditable="true">Dipan &amp; Nakas Suite Kayu Solid</h3>
+              <p class="product-summary" data-edit="prod_7_desc" contenteditable="true">Rangka tempat tidur bebas bunyi derit dengan headboard panel kayu yang menenangkan untuk hotel &amp; hunian.</p>
+              <div class="product-meta">
+                <span>Jati / Sungkai</span>
+                <button type="button" class="product-spec-link open-spec-btn">Detail Teknis</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 8 -->
+          <article class="product-card" data-category="architectural" data-product-id="akm-08">
+            <div class="product-media">
+              <span class="product-badge-lead">Proyek B2B</span>
+              <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Meja Kerja Panjang &amp; Panel Kantor Kayu">
+              <div class="product-hover-overlay">
+                <button type="button" class="btn btn-brass btn-sm open-spec-btn">Spesifikasi</button>
+                <button type="button" class="btn btn-ghost btn-sm quick-add-rfq-btn">+ RFQ</button>
+              </div>
+            </div>
+            <div class="product-body">
+              <div class="product-cat">Panel &amp; Arsitektural</div>
+              <h3 class="product-title" data-edit="prod_8_title" contenteditable="true">Meja Konferensi &amp; Worktable</h3>
+              <p class="product-summary" data-edit="prod_8_desc" contenteditable="true">Meja panjang komunal dengan jalur manajemen kabel tersembunyi untuk studio, kantor, dan ruang kolaborasi.</p>
+              <div class="product-meta">
+                <span>Proyek Komersial</span>
+                <button type="button" class="product-spec-link open-spec-btn">Detail Teknis</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Materials & Finishes Section -->
+    <section class="band" id="material">
+      <div class="container">
+        <div class="section-header-center">
+          <div class="eyebrow" data-edit="mat_eyebrow" contenteditable="true">Material &amp; Karakter Finishing</div>
+          <h2 class="section-title" data-edit="mat_title" contenteditable="true">Pilihan Kayu &amp; <em>Lapisan Akhir</em></h2>
+          <p class="section-lead" data-edit="mat_lead" contenteditable="true">
+            Klik lingkaran warna swatch untuk melihat nama tone finishing, lalu tambahkan ke permintaan sampel kayu pada formulir penawaran.
+          </p>
+        </div>
+
+        <div class="materials-grid">
+          <div class="material-card gsap-reveal" style="">
+            <div class="swatch-row" role="group" aria-label="Pilih Tone Kayu Jati">
+              <button type="button" class="swatch-dot selected" style="background: #7c4d2b;" data-tone="Smoked Teak Matte" aria-label="Smoked Teak Matte"></button>
+              <button type="button" class="swatch-dot" style="background: #a36a3c;" data-tone="Warm Natural Teak" aria-label="Warm Natural Teak"></button>
+              <button type="button" class="swatch-dot" style="background: #d4b275;" data-tone="Raw Honey Teak Oil" aria-label="Raw Honey Teak Oil"></button>
+            </div>
+            <div class="swatch-selected-label">Tone terpilih: Smoked Teak Matte</div>
+            <h3 data-edit="mat_1_title" contenteditable="true">Kayu Jati Solid Pilihan</h3>
+            <p data-edit="mat_1_desc" contenteditable="true">Kandungan minyak alami pada serat jati memberikan ketahanan tinggi terhadap perubahan cuaca, rayap, dan beban harian.</p>
+            <ul class="spec-list">
+              <li><strong>Kadar Air:</strong> 8% – 10% (Kiln-Dried)</li>
+              <li><strong>Aplikasi:</strong> Meja makan, dipan, kursi utama, area semi-outdoor</li>
+              <li><strong>Finishing:</strong> Matte PU, Natural Oil, atau Brushed Wax</li>
+            </ul>
+            <button type="button" class="btn btn-ghost btn-sm request-swatch-btn" data-wood-name="Kayu Jati Solid Pilihan">Minta Sampel Kayu Ini</button>
+          </div>
+
+          <div class="material-card gsap-reveal" style="">
+            <div class="swatch-row" role="group" aria-label="Pilih Tone Mahoni &amp; Walnut">
+              <button type="button" class="swatch-dot selected" style="background: #3d2417;" data-tone="Deep Ebony Walnut" aria-label="Deep Ebony Walnut"></button>
+              <button type="button" class="swatch-dot" style="background: #5b3824;" data-tone="Classic Dark Walnut" aria-label="Classic Dark Walnut"></button>
+              <button type="button" class="swatch-dot" style="background: #8c6244;" data-tone="Satin Chestnut Mahogany" aria-label="Satin Chestnut Mahogany"></button>
+            </div>
+            <div class="swatch-selected-label">Tone terpilih: Deep Ebony Walnut</div>
+            <h3 data-edit="mat_2_title" contenteditable="true">Mahoni &amp; Walnut Tone</h3>
+            <p data-edit="mat_2_desc" contenteditable="true">Butiran halus yang merata memudahkan pencapaian warna gelap elegan dan tampilan arsitektural yang berwibawa.</p>
+            <ul class="spec-list">
+              <li><strong>Kadar Air:</strong> 9% – 11% (Kiln-Dried)</li>
+              <li><strong>Aplikasi:</strong> Kredensa, lemari kabinet, panel dinding interior</li>
+              <li><strong>Finishing:</strong> Dark Walnut Stain, Satin Lacquer, Eboni Tone</li>
+            </ul>
+            <button type="button" class="btn btn-ghost btn-sm request-swatch-btn" data-wood-name="Mahoni &amp; Walnut Tone">Minta Sampel Kayu Ini</button>
+          </div>
+
+          <div class="material-card gsap-reveal" style="">
+            <div class="swatch-row" role="group" aria-label="Pilih Tone Sungkai &amp; Kayu Terang">
+              <button type="button" class="swatch-dot selected" style="background: #b9956b;" data-tone="Warm Amber Sungkai" aria-label="Warm Amber Sungkai"></button>
+              <button type="button" class="swatch-dot" style="background: #d6ba92;" data-tone="Clear Matte Natural" aria-label="Clear Matte Natural"></button>
+              <button type="button" class="swatch-dot" style="background: #e6d4b5;" data-tone="Subtle Nordic Whitewash" aria-label="Subtle Nordic Whitewash"></button>
+            </div>
+            <div class="swatch-selected-label">Tone terpilih: Warm Amber Sungkai</div>
+            <h3 data-edit="mat_3_title" contenteditable="true">Sungkai &amp; Kayu Terang</h3>
+            <p data-edit="mat_3_desc" contenteditable="true">Warna terang alami dengan garis serat tegas yang memberi kesan lapang, bersih, dan modern pada ruang interior.</p>
+            <ul class="spec-list">
+              <li><strong>Kadar Air:</strong> 9% – 11% (Kiln-Dried)</li>
+              <li><strong>Aplikasi:</strong> Partisi kisi, kursi lounge, rak display ruang kerja</li>
+              <li><strong>Finishing:</strong> Clear Matte, Whitewash Subtle, Natural Seal</li>
+            </ul>
+            <button type="button" class="btn btn-ghost btn-sm request-swatch-btn" data-wood-name="Sungkai &amp; Kayu Terang">Minta Sampel Kayu Ini</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Production Process Section -->
+    <section class="band band-alt" id="produksi">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="eyebrow" data-edit="proc_eyebrow" contenteditable="true">Alur Manufaktur</div>
+            <h2 class="section-title" data-edit="proc_title" contenteditable="true">Tahapan Produksi <em>Terstandar</em></h2>
+          </div>
+          <p class="section-lead" data-edit="proc_lead" contenteditable="true">
+            Dari pemilihan papan hingga pengemasan akhir, setiap tahap diperiksa agar mutu konsisten di setiap batch.
+          </p>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-step gsap-reveal" style="">
+            <div class="step-code">01</div>
+            <h3 data-edit="step_1_title" contenteditable="true">Grading &amp; Kiln-Dry</h3>
+            <p data-edit="step_1_desc" contenteditable="true">Sortasi bahan baku dan pengeringan terkontrol untuk menstabilkan kadar air kayu sebelum pemotongan presisi.</p>
+          </div>
+          <div class="process-step gsap-reveal" style="">
+            <div class="step-code">02</div>
+            <h3 data-edit="step_2_title" contenteditable="true">Pemotongan &amp; Pembentukan</h3>
+            <p data-edit="step_2_desc" contenteditable="true">Pemrosesan dimensi dengan akurasi tinggi, pembentukan profil, serta pembuatan sambungan rangka yang kokoh.</p>
+          </div>
+          <div class="process-step gsap-reveal" style="">
+            <div class="step-code">03</div>
+            <h3 data-edit="step_3_title" contenteditable="true">Perakitan &amp; Finishing</h3>
+            <p data-edit="step_3_desc" contenteditable="true">Perakitan kering, pengamplasan bertahap hingga halus, lalu aplikasi lapisan pelindung sesuai spesifikasi warna.</p>
+          </div>
+          <div class="process-step gsap-reveal" style="">
+            <div class="step-code">04</div>
+            <h3 data-edit="step_4_title" contenteditable="true">Quality Control &amp; Packing</h3>
+            <p data-edit="step_4_desc" contenteditable="true">Pemeriksaan akhir dimensi, permukaan, dan kelengkapan perangkat keras sebelum dikemas pelindung pengiriman.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- B2B & Project Portfolio Section -->
+    <section class="band" id="portofolio">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="eyebrow" data-edit="port_eyebrow" contenteditable="true">Portofolio Pengerjaan</div>
+            <h2 class="section-title" data-edit="port_title" contenteditable="true">Proyek &amp; Ruang <em>Terpasang</em></h2>
+          </div>
+          <p class="section-lead" data-edit="port_lead" contenteditable="true">
+            Contoh penerapan furnitur dan elemen kayu solid pada berbagai tipologi ruang.
+          </p>
+        </div>
+
+        <div class="portfolio-grid">
+          <div class="project-card gsap-reveal" style="">
+            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Interior residensial modern dengan elemen kayu hangat">
+            <div class="project-caption">
+              <div class="project-tag">Hunian Privat</div>
+              <h3 data-edit="proj_1_title" contenteditable="true">Residen Kayu &amp; Batu Alam</h3>
+              <p data-edit="proj_1_desc" contenteditable="true">Set ruang makan, kredensa custom, dan panel dinding kayu solid.</p>
+            </div>
+          </div>
+
+          <div class="project-card gsap-reveal" style="">
+            <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Area kafe dan lounge komersial dengan meja kursi kayu">
+            <div class="project-caption">
+              <div class="project-tag">Hospitality &amp; Kafe</div>
+              <h3 data-edit="proj_2_title" contenteditable="true">Lounge &amp; Roastery Komersial</h3>
+              <p data-edit="proj_2_desc" contenteditable="true">Meja komunal, kursi tahan pakai, dan counter bar kayu alami.</p>
+            </div>
+          </div>
+
+          <div class="project-card gsap-reveal" style="">
+            <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Ruang kerja studio dan kantor dengan furnitur kayu">
+            <div class="project-caption">
+              <div class="project-tag">Ruang Kerja &amp; Studio</div>
+              <h3 data-edit="proj_3_title" contenteditable="true">Studio Arsitektur &amp; Rapat</h3>
+              <p data-edit="proj_3_desc" contenteditable="true">Meja kerja panjang, lemari arsip kisi, dan partisi akustik.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="band band-alt" id="testimoni">
+      <div class="container">
+        <div class="section-header-center">
+          <div class="eyebrow" data-edit="testi_eyebrow" contenteditable="true">Kepercayaan Mitra</div>
+          <h2 class="section-title" data-edit="testi_title" contenteditable="true">Ulasan Klien &amp; <em>Mitra Proyek</em></h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <div class="quote-card gsap-reveal" style="">
+            <div>
+              <div class="quote-mark">“</div>
+              <p class="quote-text" data-edit="testi_1_text" contenteditable="true">
+                Sampel warna kayu dan ketepatan ukuran mengikuti gambar kerja kami dengan sangat rapi. Proses instalasi di lokasi berjalan lancar tanpa banyak penyesuaian ulang.
+              </p>
+            </div>
+            <div>
+              <div class="quote-author" data-edit="testi_1_author" contenteditable="true">Rendra Wijaya, IAI</div>
+              <div class="quote-role" data-edit="testi_1_role" contenteditable="true">Prinsipal Studio Arsitektur</div>
+            </div>
+          </div>
+
+          <div class="quote-card gsap-reveal" style="">
+            <div>
+              <div class="quote-mark">“</div>
+              <p class="quote-text" data-edit="testi_2_text" contenteditable="true">
+                Meja dan kursi untuk area komersial kami tetap kokoh dan mudah dibersihkan meski digunakan setiap hari. Komunikasi produksi jelas sejak tahap penawaran.
+              </p>
+            </div>
+            <div>
+              <div class="quote-author" data-edit="testi_2_author" contenteditable="true">Nadia Pramesti</div>
+              <div class="quote-role" data-edit="testi_2_role" contenteditable="true">Manajer Operasional Hospitality</div>
+            </div>
+          </div>
+
+          <div class="quote-card gsap-reveal" style="">
+            <div>
+              <div class="quote-mark">“</div>
+              <p class="quote-text" data-edit="testi_3_text" contenteditable="true">
+                Finishing kayu terasa hangat dan matang, tidak berlebihan mengilap. Furnitur ruang keluarga kami menjadi pusat perhatian tamu yang datang ke rumah.
+              </p>
+            </div>
+            <div>
+              <div class="quote-author" data-edit="testi_3_author" contenteditable="true">Hendra Kusuma</div>
+              <div class="quote-role" data-edit="testi_3_role" contenteditable="true">Pemilik Hunian Pribadi</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="band" id="faq">
+      <div class="container">
+        <div class="section-header-center">
+          <div class="eyebrow" data-edit="faq_eyebrow" contenteditable="true">Informasi Teknis</div>
+          <h2 class="section-title" data-edit="faq_title" contenteditable="true">Pertanyaan yang <em>Sering Diajukan</em></h2>
+        </div>
+
+        <div class="faq-wrap">
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span data-edit="faq_1_q" contenteditable="true">Apakah Agatha Karya Mandiri menerima pesanan custom sesuai ukuran ruangan?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel-inner" data-edit="faq_1_a" contenteditable="true">
+                Ya. Kami melayani penyesuaian dimensi, ketebalan papan, detail sambungan, serta warna finishing berdasarkan kebutuhan ruang atau gambar kerja arsitek dan desainer interior.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span data-edit="faq_2_q" contenteditable="true">Bagaimana cara memastikan kayu tidak mudah melengkung atau retak?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel-inner" data-edit="faq_2_a" contenteditable="true">
+                Bahan baku melewati proses pengeringan kiln-dry agar kadar airnya terkendali, dipadukan dengan konstruksi sambungan yang memberi ruang gerak alami serat kayu serta lapisan finishing pelindung.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span data-edit="faq_3_q" contenteditable="true">Berapa estimasi waktu pengerjaan untuk pesanan satuan maupun proyek B2B?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel-inner" data-edit="faq_3_a" contenteditable="true">
+                Estimasi waktu bergantung pada kompleksitas desain, ketersediaan bahan, dan jumlah unit. Jadwal produksi terperinci akan disampaikan bersama penawaran resmi setelah spesifikasi disepakati.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span data-edit="faq_4_q" contenteditable="true">Apakah tersedia pengiriman antarkota dan luar pulau?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-panel-inner" data-edit="faq_4_a" contenteditable="true">
+                Ya. Kami mengatur pengiriman domestik menggunakan armada kargo atau ekspedisi khusus furnitur dengan pengemasan pelindung sudut dan lapisan aman untuk perjalanan jarak jauh.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RFQ & Contact Section -->
+    <section class="band band-alt" id="rfq">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="eyebrow" data-edit="rfq_eyebrow" contenteditable="true">Permintaan Penawaran (RFQ)</div>
+            <h2 class="section-title" data-edit="rfq_title" contenteditable="true">Diskusikan Kebutuhan <em>Furnitur Anda</em></h2>
+          </div>
+          <p class="section-lead" data-edit="rfq_lead" contenteditable="true">
+            Tambahkan satu atau beberapa unit furnitur ke daftar permintaan, sertakan catatan ukuran atau sampel kayu, lalu kirimkan ringkasan ke tim kami.
+          </p>
+        </div>
+
+        <div class="rfq-grid" id="kontak">
+          <div class="contact-card gsap-reveal" style="">
+            <h3 data-edit="contact_card_title" contenteditable="true">Informasi Workshop &amp; Kontak</h3>
+            <p style="font-size: 0.9rem; color: var(--text-secondary);" data-edit="contact_card_desc" contenteditable="true">
+              Hubungi tim kami untuk konsultasi material, permintaan sampel finishing, maupun kunjungan jadwal terencana.
+            </p>
+
+            <ul class="contact-list">
+              <li>
+                <span class="contact-label">Alamat Workshop &amp; Showroom</span>
+                <span class="contact-val" data-edit="contact_address" contenteditable="true">Jl. Ganir-Ketapang , Kecamatan Jati, Kabupaten Kudus, Jawa Tengah 59342</span>
+              </li>
+              <li>
+                <span class="contact-label">Telepon / WhatsApp</span>
+                <span class="contact-val"><a href="tel:+6280000000000" data-edit="contact_phone" target="_blank" rel="noopener noreferrer" contenteditable="true">+62 877-6557-2997 /<br>&nbsp;+62 817-951-287-1</a></span>
+              </li>
+              <li>
+                <span class="contact-label">Email Resmi</span>
+                <span class="contact-val"><a href="mailto:halo@agathakaryamandiri.example.com" data-edit="contact_email" target="_blank" rel="noopener noreferrer" contenteditable="true">agathakaryamandiri@gmail.com</a></span>
+              </li>
+              <li>
+                <span class="contact-label">Jam Operasional</span>
+                <span class="contact-val" data-edit="contact_hours" contenteditable="true">Senin–Sabtu, 08.00–17.00 WIB</span>
+              </li>
+            </ul>
+          </div>
+
+          <form class="rfq-form gsap-reveal" id="rfqForm" style="">
+            <h3 data-edit="form_title" contenteditable="true">Formulir Permintaan Penawaran</h3>
+            <p class="rfq-form-sub" data-edit="form_sub" contenteditable="true">Susun daftar kebutuhan proyek B2B maupun hunian Anda di bawah ini.</p>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="rfqName">Nama Lengkap / Perusahaan</label>
+                <input type="text" id="rfqName" name="rfqName" placeholder="Contoh: Studio Arsitek Nusantara" required="">
+              </div>
+              <div class="form-group">
+                <label for="rfqContact">Email atau Nomor WhatsApp</label>
+                <input type="text" id="rfqContact" name="rfqContact" placeholder="Contoh: nama@perusahaan.com / 0812..." required="">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="rfqProduct">Pilih Produk / Kategori</label>
+                <select id="rfqProduct" name="rfqProduct">
+                  <option value="Meja Makan Solid Jati Arjuna">Meja Makan Solid Jati Arjuna</option>
+                  <option value="Kursi Lounge Rangka Kayu Svarna">Kursi Lounge Rangka Kayu Svarna</option>
+                  <option value="Kredensa Kisi Kayu &amp; Kuningan">Kredensa Kisi Kayu &amp; Kuningan</option>
+                  <option value="Sistem Slat &amp; Partisi Kayu">Sistem Slat &amp; Partisi Kayu</option>
+                  <option value="Kursi Makan Lengkung Kalimasada">Kursi Makan Lengkung Kalimasada</option>
+                  <option value="Meja Kopi Rendah Tray Kayu">Meja Kopi Rendah Tray Kayu</option>
+                  <option value="Dipan &amp; Nakas Suite Kayu Solid">Dipan &amp; Nakas Suite Kayu Solid</option>
+                  <option value="Meja Konferensi &amp; Worktable">Meja Konferensi &amp; Worktable</option>
+                  <option value="Proyek Custom / Multi-Unit">Proyek Custom / Multi-Unit</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="rfqQty">Kuantitas (Unit)</label>
+                <div style="display: flex; gap: 8px;">
+                  <input type="number" id="rfqQty" name="rfqQty" min="1" value="4" required="">
+                  <button type="button" class="btn btn-ghost btn-sm" id="addToRfqCartBtn" style="white-space: nowrap;">+ Tambah Item</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Multi-item RFQ List -->
+            <div class="rfq-cart-box" id="rfqCartBox" style="display: none;">
+              <div class="rfq-cart-header">
+                <span>Daftar Item RFQ (<span id="rfqCartCount">0</span>)</span>
+                <button type="button" id="clearRfqCartBtn" style="background: none; border: none; color: var(--text-muted); cursor: pointer; font-size: 0.74rem;">Kosongkan</button>
+              </div>
+              <ul class="rfq-cart-list" id="rfqCartList"></ul>
+            </div>
+
+            <div class="form-group">
+              <label for="rfqNotes">Catatan Ukuran, Jenis Kayu, Sampel Finishing, atau Target Waktu</label>
+              <textarea id="rfqNotes" name="rfqNotes" rows="4" placeholder="Tuliskan ukuran yang diinginkan, preferensi kayu/finishing, lokasi pengiriman, atau kebutuhan khusus lainnya..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-brass" style="width: 100%;" data-edit="form_submit_btn" contenteditable="true">Buat Ringkasan Penawaran</button>
+
+            <div class="rfq-action-group">
+              <button type="button" class="btn btn-ghost btn-sm" id="sendRfqWhatsAppBtn">Kirim via WhatsApp</button>
+              <button type="button" class="btn btn-ghost btn-sm" id="copyRfqSummaryBtn">Salin Teks RFQ</button>
+            </div>
+
+            <div class="form-status" id="rfqStatus" role="status"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand-logo" style="margin-bottom: 14px;">
+            <span class="brand-logo-main" data-edit="footer_brand" contenteditable="true">Agatha Karya Mandiri</span>
+            <span class="brand-logo-tag" data-edit="footer_tag" contenteditable="true">Solid Wood &amp; Architectural Millwork</span>
+          </div>
+          <p style="font-size: 0.88rem; color: var(--text-secondary); max-width: 320px;" data-edit="footer_desc" contenteditable="true">
+            Produsen furnitur kayu solid dan elemen interior presisi untuk hunian, ruang komersial, dan mitra proyek.
+          </p>
+        </div>
+
+        <div>
+          <p class="footer-col-title">Navigasi</p>
+          <ul class="footer-links">
+            <li><a href="#profil">Profil Perusahaan</a></li>
+            <li><a href="#katalog">Katalog Produk</a></li>
+            <li><a href="#material">Material &amp; Finishing</a></li>
+            <li><a href="#produksi">Tahapan Produksi</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="footer-col-title">Layanan &amp; Info</p>
+          <ul class="footer-links">
+            <li><a href="#portofolio">Portofolio Proyek</a></li>
+            <li><a href="#testimoni">Ulasan Klien</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#rfq">Permintaan Penawaran</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="footer-col-title">Kontak Langsung</p>
+          <ul class="footer-links">
+            <li data-edit="footer_address" contenteditable="true">Jl. Ganir-Ketapang, Kecamatan Jati. Kudus, Jawa Tengah - Indonesia</li>
+            <li><a href="tel:+6280000000000" data-edit="footer_phone" target="_blank" rel="noopener noreferrer" contenteditable="true">+62 877-6557-2997 / +62 817-951-287-1</a></li>
+            <li><a href="mailto:halo@agathakaryamandiri.example.com" data-edit="footer_email" target="_blank" rel="noopener noreferrer" contenteditable="true">email : agathakaryamandiri@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-edit="footer_copy" contenteditable="true">© 2019 Agatha Karya Mandiri. Seluruh hak cipta dilindungi.</span>
+        <span data-edit="footer_note" contenteditable="true">Dirancang untuk ketahanan struktur dan estetika jangka panjang.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Product Spec Modal -->
+  <div class="modal-backdrop" id="specModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <img id="modalImg" src="" alt="" class="modal-top-img">
+      <div class="modal-content">
+        <div class="modal-header">
+          <div>
+            <div class="product-cat" id="modalCat">Kategori</div>
+            <h3 class="product-title" id="modalTitle" style="font-size: 1.8rem; margin-bottom: 0;">Nama Produk</h3>
+          </div>
+          <button type="button" class="modal-close" id="closeModalBtn" aria-label="Tutup Modal">×</button>
+        </div>
+
+        <p id="modalDesc" style="color: var(--text-secondary); font-size: 0.94rem;"></p>
+
+        <div class="modal-specs-grid">
+          <div class="modal-spec-box">
+            <span>Material Utama</span>
+            <strong id="modalWood">Kayu Jati Solid Kiln-Dried</strong>
+          </div>
+          <div class="modal-spec-box">
+            <span>Dimensi Standar</span>
+            <strong id="modalDim">220 x 95 x 75 cm (Dapat Disesuaikan)</strong>
+          </div>
+          <div class="modal-spec-box">
+            <span>Konstruksi</span>
+            <strong id="modalJoinery">Mortise &amp; Tenon + Penguatan Rangka</strong>
+          </div>
+          <div class="modal-spec-box">
+            <span>Opsi Finishing &amp; Estimasi</span>
+            <strong id="modalFinish">Natural Matte / Walnut / Custom</strong>
+          </div>
+        </div>
+
+        <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: flex-end;">
+          <button type="button" class="btn btn-ghost" id="modalDismissBtn">Tutup</button>
+          <button type="button" class="btn btn-brass" id="modalSelectForRfqBtn">Tambahkan ke Daftar RFQ</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Left Quick Actions -->
+  <div class="floating-left-actions">
+    <a href="https://wa.me/6280000000000?text=Halo%20Agatha%20Karya%20Mandiri,%20saya%20ingin%20berkonsultasi%20mengenai%20furnitur%20kayu%20solid." target="_blank" rel="noopener noreferrer" class="float-btn" aria-label="Konsultasi WhatsApp">
+      <span style="color: #6fd39b;">●</span> Konsultasi WA
+    </a>
+    <button type="button" class="float-btn back-top visible" id="backToTopBtn" aria-label="Kembali ke atas" title="Kembali ke atas">↑</button>
+  </div>
+
+  <!-- Vocabulary Editor Toolbar -->
+  <div class="vocab-toast" id="vocabToast" role="status">Mode edit aktif: klik teks bertanda garis putus untuk mengubah.</div>
+  <div class="vocab-toolbar" aria-label="Alat Edit Kosakata">
+    <button type="button" class="vocab-pill-btn active-edit" id="toggleEditVocabBtn">Edit Kosakata: ON</button>
+    <button type="button" class="vocab-pill-btn" id="saveVocabBtn">Simpan</button>
+    <button type="button" class="vocab-pill-btn" id="resetVocabBtn">Reset Default</button>
+    <button type="button" class="vocab-pill-btn" id="exportHtmlBtn">Export HTML</button>
+  </div>
+
+  <script>
+    (function () {
+      const STORAGE_KEY = "akm_dark_luxury_vocab_v1";
+
+      const PRODUCT_SPECS = {
+        "akm-01": {
+          category: "Meja & Kursi Makan",
+          title: "Meja Makan Solid Jati Arjuna",
+          desc: "Dirancang sebagai pusat ruang makan keluarga maupun ruang pertemuan privat dengan permukaan kayu solid yang stabil dan tepi bevel nyaman disentuh.",
+          wood: "Kayu Jati Solid Pilihan (MC 8%–10%)",
+          dim: "220 x 95 x 75 cm (Custom 180–300 cm)",
+          joinery: "Mortise & Tenon + Batang Penguat Tersembunyi",
+          finish: "Natural Matte PU / Warm Teak Oil • Est. 3–4 Minggu",
+          img: "https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=900&q=80"
+        },
+        "akm-02": {
+          category: "Ruang Tamu & Lounge",
+          title: "Kursi Lounge Rangka Kayu Svarna",
+          desc: "Menghadirkan kenyamanan duduk santai untuk ruang tamu, lobi butik, atau sudut baca dengan proporsi kemiringan yang seimbang.",
+          wood: "Kayu Sungkai / Jati Solid Kiln-Dried",
+          dim: "72 x 78 x 76 cm",
+          joinery: "Finger & Dowel Joinery dengan Pengunci Kayu",
+          finish: "Matte Lacquer / Natural Amber • Est. 3 Minggu",
+          img: "https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?auto=format&fit=crop&w=900&q=80"
+        },
+        "akm-03": {
+          category: "Kabinet & Kredensa",
+          title: "Kredensa Kisi Kayu & Kuningan",
+          desc: "Menyimpan perangkat media, peralatan saji, atau dokumen penting dengan sirkulasi udara alami melalui bilah kisi presisi.",
+          wood: "Kayu Mahoni / Walnut Tone + Aksen Logam",
+          dim: "180 x 45 x 78 cm",
+          joinery: "Dovetail & Rabbet Cabinet Construction",
+          finish: "Deep Walnut Satin / Brushed Brass Accent • Est. 4 Minggu",
+          img: "https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=900&q=80"
+        },
+        "akm-04": {
+          category: "Panel & Arsitektural",
+          title: "Sistem Slat & Partisi Kayu",
+          desc: "Solusi modular untuk membagi zonasi ruang terbuka, memperkaya tekstur dinding, dan membantu meredam pantulan suara ruangan.",
+          wood: "Jati, Sungkai, atau Mahoni Terkalibrasi",
+          dim: "Modul 60 x 280 cm (Dapat Disambung)",
+          joinery: "Concealed Cleat & Modular Rail System",
+          finish: "Matte Clear / Warm Wood Stain • Made to Order",
+          img: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
+        },
+        "akm-05": {
+          category: "Meja & Kursi Makan",
+          title: "Kursi Makan Lengkung Kalimasada",
+          desc: "Menggabungkan siluet ringan dengan struktur rangka yang tahan untuk pemakaian rutin di rumah maupun restoran.",
+          wood: "Kayu Jati Solid Pilihan",
+          dim: "54 x 52 x 79 cm",
+          joinery: "Steam-Bended Crest Rail & Tenon Legs",
+          finish: "Satin Natural / Aged Teak • Est. 3 Minggu",
+          img: "https://images.unsplash.com/photo-1538688525198-9b88f6f53126?auto=format&fit=crop&w=900&q=80"
+        },
+        "akm-06": {
+          category: "Ruang Tamu & Lounge",
+          title: "Meja Kopi Rendah Tray Kayu",
+          desc: "Meja tengah proporsional dengan tepi terangkat halus agar barang tetap aman dan ruang terasa lebih tertata.",
+          wood: "Kayu Mahoni / Jati Solid",
+          dim: "125 x 65 x 36 cm",
+          joinery: "Mitered Frame & Reinforced Base",
+          finish: "Natural Matte / Smoked Wood • Est. 2–3 Minggu",
+          img: "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=80"
+        },
+        "akm-07": {
+          category: "Kabinet & Kredensa",
+          title: "Dipan & Nakas Suite Kayu Solid",
+          desc: "Konstruksi tempat tidur kokoh dan stabil untuk kenyamanan istirahat optimal di hunian maupun kamar tamu komersial.",
+          wood: "Kayu Jati / Sungkai Kiln-Dried",
+          dim: "Queen 160x200 / King 180x200 cm",
+          joinery: "Heavy-Duty Lock Joint & Slatted Support",
+          finish: "Warm Honey / Natural Matte • Est. 4 Minggu",
+          img: "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80"
+        },
+        "akm-08": {
+          category: "Panel & Arsitektural",
+          title: "Meja Konferensi & Worktable",
+          desc: "Dirancang untuk ruang rapat dan meja kerja tim dengan jalur kabel rapi serta permukaan tahan gores ringan.",
+          wood: "Kayu Solid Pilihan + Rangka Besi/Kayu",
+          dim: "280 x 110 x 75 cm (Custom)",
+          joinery: "Structural Beam + Grommet Cable Access",
+          finish: "Matte Protective Coat • Proyek B2B",
+          img: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80"
+        }
+      };
+
+      // Capture default editable text
+      const defaultVocab = {};
+      document.querySelectorAll("[data-edit]").forEach((el) => {
+        const key = el.getAttribute("data-edit");
+        defaultVocab[key] = el.innerHTML.trim();
+      });
+
+      function showToast(msg) {
+        const toast = document.getElementById("vocabToast");
+        if (!toast) return;
+        toast.textContent = msg;
+        toast.classList.add("show");
+        clearTimeout(showToast._timer);
+        showToast._timer = setTimeout(() => {
+          toast.classList.remove("show");
+        }, 2600);
+      }
+
+      function applyVocabMap(map) {
+        if (!map || typeof map !== "object") return;
+        Object.keys(map).forEach((key) => {
+          const el = document.querySelector(`[data-edit="${key}"]`);
+          if (el) {
+            el.innerHTML = map[key];
+          }
+        });
+      }
+
+      function collectCurrentVocab() {
+        const current = {};
+        document.querySelectorAll("[data-edit]").forEach((el) => {
+          const key = el.getAttribute("data-edit");
+          current[key] = el.innerHTML.trim();
+        });
+        return current;
+      }
+
+      // Load saved vocabulary if present
+      try {
+        const savedRaw = localStorage.getItem(STORAGE_KEY);
+        if (savedRaw) {
+          const savedMap = JSON.parse(savedRaw);
+          applyVocabMap(savedMap);
+        }
+      } catch (err) {
+        // Ignore storage read errors
+      }
+
+      // Vocabulary Editor Controls
+      const toggleEditBtn = document.getElementById("toggleEditVocabBtn");
+      const saveVocabBtn = document.getElementById("saveVocabBtn");
+      const resetVocabBtn = document.getElementById("resetVocabBtn");
+      const exportHtmlBtn = document.getElementById("exportHtmlBtn");
+
+      let isEditing = false;
+
+      function setEditMode(active) {
+        isEditing = active;
+        document.body.classList.toggle("editing-vocab", isEditing);
+        document.querySelectorAll("[data-edit]").forEach((el) => {
+          el.setAttribute("contenteditable", isEditing ? "true" : "false");
+        });
+        if (toggleEditBtn) {
+          toggleEditBtn.textContent = isEditing ? "Edit Kosakata: ON" : "Edit Kosakata: OFF";
+          toggleEditBtn.classList.toggle("active-edit", isEditing);
+          toggleEditBtn.classList.toggle("primary", !isEditing);
+        }
+        showToast(isEditing ? "Mode edit aktif: klik teks bertanda garis putus untuk mengubah." : "Mode edit dinonaktifkan.");
+      }
+
+      if (toggleEditBtn) {
+        toggleEditBtn.addEventListener("click", () => {
+          setEditMode(!isEditing);
+        });
+      }
+
+      if (saveVocabBtn) {
+        saveVocabBtn.addEventListener("click", () => {
+          try {
+            const data = collectCurrentVocab();
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+            showToast("Perubahan kosakata disimpan ke browser.");
+          } catch (err) {
+            showToast("Gagal menyimpan ke penyimpanan lokal.");
+          }
+        });
+      }
+
+      if (resetVocabBtn) {
+        resetVocabBtn.addEventListener("click", () => {
+          applyVocabMap(defaultVocab);
+          try {
+            localStorage.removeItem(STORAGE_KEY);
+          } catch (err) {
+            // Ignore
+          }
+          showToast("Kosakata dikembalikan ke setelan awal.");
+        });
+      }
+
+      if (exportHtmlBtn) {
+        exportHtmlBtn.addEventListener("click", () => {
+          const wasEditing = isEditing;
+          if (wasEditing) {
+            document.body.classList.remove("editing-vocab");
+            document.querySelectorAll("[data-edit]").forEach((el) => {
+              el.removeAttribute("contenteditable");
+            });
+          }
+
+          const clone = document.documentElement.cloneNode(true);
+          const preloader = clone.querySelector("#preloader");
+          if (preloader) {
+            preloader.remove();
+          }
+          // Strip editor-only UI from exported production HTML
+          clone.querySelector(".vocab-toolbar")?.remove();
+          clone.querySelector("#vocabToast")?.remove();
+
+          // Ensure animated elements are visible in static export
+          clone.querySelectorAll(".gsap-hero, .gsap-reveal").forEach((el) => {
+            el.style.opacity = "1";
+            el.style.transform = "none";
+          });
+
+          clone.querySelectorAll("[contenteditable]").forEach((el) => el.removeAttribute("contenteditable"));
+          clone.querySelector("body")?.classList.remove("editing-vocab");
+
+          const htmlStr = "<!DOCTYPE html>\n" + clone.outerHTML;
+          const blob = new Blob([htmlStr], { type: "text/html;charset=utf-8" });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement("a");
+          a.href = url;
+          a.download = "agatha-karya-mandiri-edited.html";
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          URL.revokeObjectURL(url);
+
+          if (wasEditing) {
+            setEditMode(true);
+          }
+          showToast("Berkas HTML bersih berhasil diekspor.");
+        });
+      }
+
+      // Header scroll state, progress bar, back-to-top, & scroll spy
+      const siteHeader = document.getElementById("siteHeader");
+      const scrollProgress = document.getElementById("scrollProgress");
+      const backToTopBtn = document.getElementById("backToTopBtn");
+      const mobileMenuOpen = document.getElementById("mobileMenuOpen");
+      const mobileDrawer = document.getElementById("mobileDrawer");
+      const mobileDrawerClose = document.getElementById("mobileDrawerClose");
+      const navAnchors = document.querySelectorAll("#desktopNavLinks a");
+      const trackedSections = ["profil", "katalog", "material", "produksi", "portofolio", "kontak"]
+        .map((id) => document.getElementById(id))
+        .filter(Boolean);
+
+      function handleScrollUI() {
+        const scrollY = window.scrollY;
+        if (siteHeader) {
+          siteHeader.classList.toggle("scrolled", scrollY > 36);
+        }
+        if (backToTopBtn) {
+          backToTopBtn.classList.toggle("visible", scrollY > 520);
+        }
+        if (scrollProgress) {
+          const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+          const pct = docHeight > 0 ? Math.min(100, Math.max(0, (scrollY / docHeight) * 100)) : 0;
+          scrollProgress.style.width = pct + "%";
+        }
+
+        // Active section highlight
+        let activeId = "";
+        const offset = scrollY + 180;
+        trackedSections.forEach((sec) => {
+          if (offset >= sec.offsetTop && offset < sec.offsetTop + sec.offsetHeight) {
+            activeId = sec.id;
+          }
+        });
+        navAnchors.forEach((a) => {
+          const href = a.getAttribute("href");
+          a.classList.toggle("active", href === "#" + activeId);
+        });
+      }
+
+      window.addEventListener("scroll", handleScrollUI, { passive: true });
+      handleScrollUI();
+
+      if (backToTopBtn) {
+        backToTopBtn.addEventListener("click", () => {
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      }
+
+      function closeMobileDrawer() {
+        if (mobileDrawer) {
+          mobileDrawer.classList.remove("open");
+          mobileDrawer.setAttribute("aria-hidden", "true");
+        }
+      }
+
+      if (mobileMenuOpen && mobileDrawer) {
+        mobileMenuOpen.addEventListener("click", () => {
+          mobileDrawer.classList.add("open");
+          mobileDrawer.setAttribute("aria-hidden", "false");
+        });
+      }
+
+      if (mobileDrawerClose) {
+        mobileDrawerClose.addEventListener("click", closeMobileDrawer);
+      }
+
+      document.querySelectorAll(".drawer-link").forEach((link) => {
+        link.addEventListener("click", closeMobileDrawer);
+      });
+
+      // Catalog Filter + Real-Time Search
+      const filterBtns = document.querySelectorAll(".filter-btn");
+      const productCards = document.querySelectorAll(".product-card");
+      const catalogSearchInput = document.getElementById("catalogSearchInput");
+      const catalogCountLabel = document.getElementById("catalogCountLabel");
+      const catalogEmptyState = document.getElementById("catalogEmptyState");
+      const resetCatalogFilterBtn = document.getElementById("resetCatalogFilterBtn");
+
+      let currentCategory = "all";
+      let currentSearch = "";
+
+      function updateCatalogDisplay() {
+        let visibleCount = 0;
+        const query = currentSearch.trim().toLowerCase();
+
+        productCards.forEach((card) => {
+          const cat = card.getAttribute("data-category");
+          const textContent = card.textContent.toLowerCase();
+          const matchCat = currentCategory === "all" || cat === currentCategory;
+          const matchQuery = !query || textContent.includes(query);
+          const show = matchCat && matchQuery;
+
+          card.classList.toggle("is-hidden", !show);
+          if (show) visibleCount++;
+        });
+
+        if (catalogCountLabel) {
+          catalogCountLabel.textContent = `Menampilkan ${visibleCount} dari ${productCards.length} koleksi`;
+        }
+        if (catalogEmptyState) {
+          catalogEmptyState.classList.toggle("visible", visibleCount === 0);
+        }
+        if (window.ScrollTrigger) {
+          ScrollTrigger.refresh();
+        }
+      }
+
+      filterBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          currentCategory = btn.getAttribute("data-filter") || "all";
+          filterBtns.forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          updateCatalogDisplay();
+        });
+      });
+
+      if (catalogSearchInput) {
+        catalogSearchInput.addEventListener("input", (e) => {
+          currentSearch = e.target.value || "";
+          updateCatalogDisplay();
+        });
+      }
+
+      if (resetCatalogFilterBtn) {
+        resetCatalogFilterBtn.addEventListener("click", () => {
+          currentCategory = "all";
+          currentSearch = "";
+          if (catalogSearchInput) catalogSearchInput.value = "";
+          filterBtns.forEach((b) => {
+            b.classList.toggle("active", b.getAttribute("data-filter") === "all");
+          });
+          updateCatalogDisplay();
+        });
+      }
+
+      // Interactive Material Swatches & Sample Request
+      document.querySelectorAll(".material-card").forEach((card) => {
+        const dots = card.querySelectorAll(".swatch-dot");
+        const label = card.querySelector(".swatch-selected-label");
+        dots.forEach((dot) => {
+          dot.addEventListener("click", () => {
+            dots.forEach((d) => d.classList.remove("selected"));
+            dot.classList.add("selected");
+            const tone = dot.getAttribute("data-tone") || "";
+            if (label) {
+              label.textContent = `Tone terpilih: ${tone}`;
+            }
+          });
+        });
+      });
+
+      document.querySelectorAll(".request-swatch-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const card = btn.closest(".material-card");
+          const selectedDot = card ? card.querySelector(".swatch-dot.selected") : null;
+          const tone = selectedDot ? selectedDot.getAttribute("data-tone") : "Standard";
+          const woodName = btn.getAttribute("data-wood-name") || "Kayu Solid";
+
+          const rfqNotes = document.getElementById("rfqNotes");
+          const rfqSec = document.getElementById("rfq");
+          if (rfqNotes) {
+            const sampleLine = `[Permintaan Sampel Kayu: ${woodName} — Tone: ${tone}]`;
+            if (!rfqNotes.value.includes(sampleLine)) {
+              rfqNotes.value = rfqNotes.value ? `${rfqNotes.value.trim()}\n${sampleLine}` : sampleLine;
+            }
+          }
+          showToast(`Sampel ${woodName} (${tone}) ditambahkan ke catatan RFQ.`);
+          if (rfqSec) {
+            rfqSec.scrollIntoView({ behavior: "smooth" });
+          }
+        });
+      });
+
+      // Multi-Item RFQ Cart Management
+      const rfqCart = [];
+      const rfqProductSelect = document.getElementById("rfqProduct");
+      const rfqQtyInput = document.getElementById("rfqQty");
+      const addToRfqCartBtn = document.getElementById("addToRfqCartBtn");
+      const rfqCartBox = document.getElementById("rfqCartBox");
+      const rfqCartList = document.getElementById("rfqCartList");
+      const rfqCartCount = document.getElementById("rfqCartCount");
+      const clearRfqCartBtn = document.getElementById("clearRfqCartBtn");
+
+      function renderRfqCart() {
+        if (!rfqCartBox || !rfqCartList || !rfqCartCount) return;
+        rfqCartCount.textContent = String(rfqCart.length);
+        rfqCartBox.style.display = rfqCart.length > 0 ? "block" : "none";
+        rfqCartList.innerHTML = "";
+
+        rfqCart.forEach((item, idx) => {
+          const li = document.createElement("li");
+          li.className = "rfq-cart-item";
+
+          const info = document.createElement("span");
+          info.textContent = `${item.name} — ${item.qty} unit`;
+
+          const removeBtn = document.createElement("button");
+          removeBtn.type = "button";
+          removeBtn.className = "rfq-cart-remove";
+          removeBtn.textContent = "Hapus";
+          removeBtn.addEventListener("click", () => {
+            rfqCart.splice(idx, 1);
+            renderRfqCart();
+          });
+
+          li.appendChild(info);
+          li.appendChild(removeBtn);
+          rfqCartList.appendChild(li);
+        });
+      }
+
+      function addItemToRfqCart(name, qty) {
+        const cleanQty = Math.max(1, parseInt(qty, 10) || 1);
+        const existing = rfqCart.find((it) => it.name === name);
+        if (existing) {
+          existing.qty += cleanQty;
+        } else {
+          rfqCart.push({ name, qty: cleanQty });
+        }
+        renderRfqCart();
+      }
+
+      if (addToRfqCartBtn && rfqProductSelect && rfqQtyInput) {
+        addToRfqCartBtn.addEventListener("click", () => {
+          addItemToRfqCart(rfqProductSelect.value, rfqQtyInput.value);
+          showToast(`"${rfqProductSelect.value}" ditambahkan ke daftar RFQ.`);
+        });
+      }
+
+      if (clearRfqCartBtn) {
+        clearRfqCartBtn.addEventListener("click", () => {
+          rfqCart.length = 0;
+          renderRfqCart();
+        });
+      }
+
+      // Quick add from product cards
+      document.querySelectorAll(".quick-add-rfq-btn").forEach((btn) => {
+        btn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          const card = btn.closest(".product-card");
+          const titleEl = card ? card.querySelector(".product-title") : null;
+          const prodName = titleEl ? titleEl.textContent.trim() : "Furnitur Kayu Solid";
+          addItemToRfqCart(prodName, 1);
+          showToast(`"${prodName}" (1 unit) ditambahkan ke daftar RFQ.`);
+        });
+      });
+
+      // Product Spec Modal
+      const specModal = document.getElementById("specModal");
+      const closeModalBtn = document.getElementById("closeModalBtn");
+      const modalDismissBtn = document.getElementById("modalDismissBtn");
+      const modalSelectForRfqBtn = document.getElementById("modalSelectForRfqBtn");
+      const openCatalogQuickBtn = document.getElementById("openCatalogQuickBtn");
+
+      let activeSpecTitle = "Meja Makan Solid Jati Arjuna";
+
+      function openSpecModalById(id) {
+        const spec = PRODUCT_SPECS[id] || PRODUCT_SPECS["akm-01"];
+        const cardEl = document.querySelector(`.product-card[data-product-id="${id}"]`);
+        const liveTitleEl = cardEl ? cardEl.querySelector(".product-title") : null;
+        const displayTitle = liveTitleEl ? liveTitleEl.textContent.trim() : spec.title;
+
+        activeSpecTitle = displayTitle;
+        document.getElementById("modalImg").src = spec.img;
+        document.getElementById("modalImg").alt = displayTitle;
+        document.getElementById("modalCat").textContent = spec.category;
+        document.getElementById("modalTitle").textContent = displayTitle;
+        document.getElementById("modalDesc").textContent = spec.desc;
+        document.getElementById("modalWood").textContent = spec.wood;
+        document.getElementById("modalDim").textContent = spec.dim;
+        document.getElementById("modalJoinery").textContent = spec.joinery;
+        document.getElementById("modalFinish").textContent = spec.finish;
+
+        if (specModal) {
+          specModal.classList.add("open");
+        }
+      }
+
+      function closeSpecModal() {
+        if (specModal) {
+          specModal.classList.remove("open");
+        }
+      }
+
+      document.querySelectorAll(".open-spec-btn").forEach((btn) => {
+        btn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          const card = btn.closest(".product-card");
+          const id = card ? card.getAttribute("data-product-id") : "akm-01";
+          openSpecModalById(id);
+        });
+      });
+
+      if (openCatalogQuickBtn) {
+        openCatalogQuickBtn.addEventListener("click", () => {
+          openSpecModalById("akm-01");
+        });
+      }
+
+      if (closeModalBtn) closeModalBtn.addEventListener("click", closeSpecModal);
+      if (modalDismissBtn) modalDismissBtn.addEventListener("click", closeSpecModal);
+      if (specModal) {
+        specModal.addEventListener("click", (e) => {
+          if (e.target === specModal) closeSpecModal();
+        });
+      }
+
+      if (modalSelectForRfqBtn) {
+        modalSelectForRfqBtn.addEventListener("click", () => {
+          if (rfqProductSelect) {
+            const matched = Array.from(rfqProductSelect.options).find((opt) => opt.value === activeSpecTitle);
+            if (matched) {
+              rfqProductSelect.value = activeSpecTitle;
+            } else {
+              rfqProductSelect.value = "Proyek Custom / Multi-Unit";
+            }
+          }
+          addItemToRfqCart(activeSpecTitle, 1);
+          closeSpecModal();
+          const rfqSec = document.getElementById("rfq");
+          if (rfqSec) {
+            rfqSec.scrollIntoView({ behavior: "smooth" });
+          }
+        });
+      }
+
+      // Keyboard Escape support for Modal & Drawer
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          closeSpecModal();
+          closeMobileDrawer();
+        }
+      });
+
+      // FAQ Accordion
+      document.querySelectorAll(".faq-trigger").forEach((trigger) => {
+        trigger.addEventListener("click", () => {
+          const item = trigger.closest(".faq-item");
+          const panel = item ? item.querySelector(".faq-panel") : null;
+          if (!item || !panel) return;
+
+          const isOpen = item.classList.contains("open");
+          document.querySelectorAll(".faq-item.open").forEach((openItem) => {
+            if (openItem !== item) {
+              openItem.classList.remove("open");
+              const openPanel = openItem.querySelector(".faq-panel");
+              if (openPanel) openPanel.style.maxHeight = null;
+            }
+          });
+
+          item.classList.toggle("open", !isOpen);
+          trigger.setAttribute("aria-expanded", String(!isOpen));
+          panel.style.maxHeight = !isOpen ? panel.scrollHeight + "px" : null;
+        });
+      });
+
+      // RFQ Form submission, WhatsApp forward, & Copy summary
+      const rfqForm = document.getElementById("rfqForm");
+      const rfqStatus = document.getElementById("rfqStatus");
+      const sendRfqWhatsAppBtn = document.getElementById("sendRfqWhatsAppBtn");
+      const copyRfqSummaryBtn = document.getElementById("copyRfqSummaryBtn");
+
+      function buildRfqMessage() {
+        const nameVal = (document.getElementById("rfqName")?.value || "").trim() || "Calon Mitra / Klien";
+        const contactVal = (document.getElementById("rfqContact")?.value || "").trim() || "-";
+        const prodVal = rfqProductSelect ? rfqProductSelect.value : "Furnitur Kayu";
+        const qtyVal = rfqQtyInput ? rfqQtyInput.value : "1";
+        const notesVal = (document.getElementById("rfqNotes")?.value || "").trim() || "-";
+
+        const items = rfqCart.length > 0
+          ? rfqCart.map((it, i) => `${i + 1}. ${it.name} (${it.qty} unit)`).join("\n")
+          : `1. ${prodVal} (${qtyVal} unit)`;
+
+        return [
+          "PERMINTAAN PENAWARAN (RFQ) — AGATHA KARYA MANDIRI",
+          `Nama / Perusahaan: ${nameVal}`,
+          `Kontak: ${contactVal}`,
+          "Daftar Kebutuhan:",
+          items,
+          `Catatan Teknis: ${notesVal}`
+        ].join("\n");
+      }
+
+      if (rfqForm && rfqStatus) {
+        rfqForm.addEventListener("submit", (e) => {
+          e.preventDefault();
+          const summary = buildRfqMessage();
+          rfqStatus.className = "form-status success";
+          rfqStatus.textContent = "Ringkasan RFQ berhasil disiapkan:\n\n" + summary;
+          showToast("Ringkasan permintaan penawaran siap dikirim.");
+        });
+      }
+
+      if (sendRfqWhatsAppBtn) {
+        sendRfqWhatsAppBtn.addEventListener("click", () => {
+          const msg = encodeURIComponent(buildRfqMessage());
+          window.open(`https://wa.me/6280000000000?text=${msg}`, "_blank", "noopener,noreferrer");
+        });
+      }
+
+      if (copyRfqSummaryBtn) {
+        copyRfqSummaryBtn.addEventListener("click", () => {
+          const text = buildRfqMessage();
+          const tempArea = document.createElement("textarea");
+          tempArea.value = text;
+          tempArea.style.position = "fixed";
+          tempArea.style.opacity = "0";
+          document.body.appendChild(tempArea);
+          tempArea.select();
+          try {
+            document.execCommand("copy");
+            showToast("Ringkasan RFQ disalin ke clipboard.");
+          } catch (err) {
+            showToast("Gagal menyalin teks RFQ.");
+          }
+          document.body.removeChild(tempArea);
+        });
+      }
+
+      // Lenis + GSAP ScrollTrigger initialization with fail-safe preloader timeout
+      let preloaderDismissed = false;
+      function dismissPreloaderFallback() {
+        if (preloaderDismissed) return;
+        preloaderDismissed = true;
+        const preloader = document.getElementById("preloader");
+        if (preloader) {
+          preloader.style.transition = "opacity 0.4s ease";
+          preloader.style.opacity = "0";
+          preloader.style.pointerEvents = "none";
+          setTimeout(() => {
+            preloader.style.visibility = "hidden";
+          }, 420);
+        }
+      }
+
+      setTimeout(dismissPreloaderFallback, 2400);
+
+      window.addEventListener("load", () => {
+        const preloader = document.getElementById("preloader");
+        const preloaderBar = document.getElementById("preloaderBar");
+
+        let lenis = null;
+        if (typeof Lenis !== "undefined") {
+          lenis = new Lenis({
+            duration: 1.15,
+            easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+            smoothWheel: true
+          });
+        }
+
+        if (typeof gsap !== "undefined" && typeof ScrollTrigger !== "undefined") {
+          gsap.registerPlugin(ScrollTrigger);
+
+          if (lenis) {
+            lenis.on("scroll", ScrollTrigger.update);
+            gsap.ticker.add((time) => {
+              lenis.raf(time * 1000);
+            });
+            gsap.ticker.lagSmoothing(0);
+          }
+
+          const tl = gsap.timeline({
+            onComplete: () => {
+              preloaderDismissed = true;
+              if (preloader) {
+                preloader.style.pointerEvents = "none";
+                preloader.style.visibility = "hidden";
+              }
+            }
+          });
+
+          if (preloaderBar) {
+            tl.to(preloaderBar, { scaleX: 1, duration: 0.65, ease: "power2.inOut" });
+          }
+          if (preloader) {
+            tl.to(preloader, { opacity: 0, duration: 0.45, ease: "power2.out" }, "+=0.08");
+          }
+
+          tl.from(".gsap-hero", {
+            y: 26,
+            opacity: 0,
+            duration: 0.75,
+            stagger: 0.1,
+            ease: "power3.out",
+            clearProps: "all"
+          }, "-=0.25");
+
+          const heroImg = document.getElementById("heroParallaxImg");
+          if (heroImg) {
+            gsap.to(heroImg, {
+              yPercent: 14,
+              ease: "none",
+              scrollTrigger: {
+                trigger: ".hero",
+                start: "top top",
+                end: "bottom top",
+                scrub: true
+              }
+            });
+          }
+
+          document.querySelectorAll(".counter-num").forEach((numEl) => {
+            const target = parseInt(numEl.getAttribute("data-target") || "0", 10);
+            const suffix = numEl.getAttribute("data-suffix") || "";
+            const obj = { val: 0 };
+            gsap.to(obj, {
+              val: target,
+              duration: 1.5,
+              ease: "power2.out",
+              scrollTrigger: {
+                trigger: numEl,
+                start: "top 88%",
+                once: true
+              },
+              onUpdate: () => {
+                numEl.textContent = Math.round(obj.val) + suffix;
+              }
+            });
+          });
+
+          gsap.utils.toArray(".gsap-reveal").forEach((el) => {
+            gsap.from(el, {
+              y: 28,
+              opacity: 0,
+              duration: 0.7,
+              ease: "power2.out",
+              clearProps: "all",
+              scrollTrigger: {
+                trigger: el,
+                start: "top 86%",
+                once: true
+              }
+            });
+          });
+        } else {
+          dismissPreloaderFallback();
+          if (lenis) {
+            function raf(time) {
+              lenis.raf(time);
+              requestAnimationFrame(raf);
+            }
+            requestAnimationFrame(raf);
+          }
+        }
+      });
+    })();
+  </script>
+
+</body></html>
